@@ -1,0 +1,7509 @@
+{
+ "file": "Optum DS V3 EXTENDED • AI Ready",
+ "fileKey": null,
+ "pages": 64,
+ "collections": [
+  {
+   "name": "semantic",
+   "key": "3136ca0a2f02bcba3c867ac6fec25d9faecca605",
+   "modes": [
+    "semantic"
+   ],
+   "defaultMode": "semantic",
+   "variables": [
+    {
+     "name": "border-width/lg",
+     "type": "FLOAT",
+     "key": "8d48f2664c0982ceaf437e147151430bf4bfb831",
+     "hidden": false,
+     "values": {
+      "semantic": 4
+     }
+    },
+    {
+     "name": "border-width/md",
+     "type": "FLOAT",
+     "key": "a96270a86f5de77427548d791752aa3177c9d5c5",
+     "hidden": false,
+     "values": {
+      "semantic": 3
+     }
+    },
+    {
+     "name": "border-width/sm",
+     "type": "FLOAT",
+     "key": "40082b90e1bc153ab62f43776750d1d695a92984",
+     "hidden": false,
+     "values": {
+      "semantic": 2
+     }
+    },
+    {
+     "name": "border-width/xl",
+     "type": "FLOAT",
+     "key": "b72657d09bff124d744d09edb4d23337f5a467d1",
+     "hidden": false,
+     "values": {
+      "semantic": 6
+     }
+    },
+    {
+     "name": "border-width/xs",
+     "type": "FLOAT",
+     "key": "4c227de4a6f8e5ea0065a041131c593bf843f2f6",
+     "hidden": false,
+     "values": {
+      "semantic": 1
+     }
+    },
+    {
+     "name": "breakpoints/tablet",
+     "type": "FLOAT",
+     "key": "d66b859949b09cb3ce0f1c86d3dbf367143f75e2",
+     "hidden": false,
+     "values": {
+      "semantic": 769
+     }
+    },
+    {
+     "name": "breakpoints/desktop",
+     "type": "FLOAT",
+     "key": "9948b5ce02fd244a91d231072b9754eae24fa0c4",
+     "hidden": false,
+     "values": {
+      "semantic": 1440
+     }
+    },
+    {
+     "name": "breakpoints/desktop-hd",
+     "type": "FLOAT",
+     "key": "9e1411406c779310bfdc980e042b3535edff716d",
+     "hidden": false,
+     "values": {
+      "semantic": 1600
+     }
+    },
+    {
+     "name": "breakpoints/narrow-tablet",
+     "type": "FLOAT",
+     "key": "88925f8cf22f6a0ba57c5a0861dc3ab667f577d7",
+     "hidden": false,
+     "values": {
+      "semantic": 541
+     }
+    },
+    {
+     "name": "border-radius/lg",
+     "type": "FLOAT",
+     "key": "8d1bb3fc4a17a6a9d93493ad07cefb8ff5fbb320",
+     "hidden": false,
+     "values": {
+      "semantic": 16
+     }
+    },
+    {
+     "name": "border-radius/md",
+     "type": "FLOAT",
+     "key": "9c05b20eb6e47d9dff999a318216851362feceb6",
+     "hidden": false,
+     "values": {
+      "semantic": 12
+     }
+    },
+    {
+     "name": "border-radius/sm",
+     "type": "FLOAT",
+     "key": "abbd1416697a4b8099c82e69520c526ba610c31f",
+     "hidden": false,
+     "values": {
+      "semantic": 8
+     }
+    },
+    {
+     "name": "border-radius/xl",
+     "type": "FLOAT",
+     "key": "74a74898955238505df878620881af280ef100eb",
+     "hidden": false,
+     "values": {
+      "semantic": 24
+     }
+    },
+    {
+     "name": "border-radius/xs",
+     "type": "FLOAT",
+     "key": "e732d47696e04114b79f7fbadebbc39437569ad6",
+     "hidden": false,
+     "values": {
+      "semantic": 4
+     }
+    },
+    {
+     "name": "border-radius/2xl",
+     "type": "FLOAT",
+     "key": "95a81d3eb323e32bc83cb998797592ab9dca3042",
+     "hidden": false,
+     "values": {
+      "semantic": 32
+     }
+    },
+    {
+     "name": "border-radius/full",
+     "type": "FLOAT",
+     "key": "35825869b4e6c96c4bc1168d161d8c59f5573b7b",
+     "hidden": false,
+     "values": {
+      "semantic": 100
+     }
+    },
+    {
+     "name": "focus-outline/color",
+     "type": "FLOAT",
+     "key": "049027ee58c8721f66937d971f79f243215465e4",
+     "hidden": false,
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "focus-outline/style",
+     "type": "FLOAT",
+     "key": "474ea7628822f7aa603f9ed075ca77dc76b9fdae",
+     "hidden": false,
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "focus-outline/width",
+     "type": "FLOAT",
+     "key": "d8e8ae441d3cf64aa8c788f152726e35fe91304b",
+     "hidden": false,
+     "values": {
+      "semantic": 2
+     }
+    },
+    {
+     "name": "focus-outline/offset/large",
+     "type": "FLOAT",
+     "key": "ae956ab5e94de5840df6d750c0c1b3794e44bf35",
+     "hidden": false,
+     "values": {
+      "semantic": 3
+     }
+    },
+    {
+     "name": "focus-outline/offset/medium",
+     "type": "FLOAT",
+     "key": "5d132e1fba43a0d092c3bd47b6d57e14af914b40",
+     "hidden": false,
+     "values": {
+      "semantic": 2
+     }
+    },
+    {
+     "name": "focus-outline/high-contrast/color",
+     "type": "FLOAT",
+     "key": "9b565942f65fb0ad69614c8fa261f8d51c8e6339",
+     "hidden": false,
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "focus-outline/offset/sm",
+     "type": "FLOAT",
+     "key": "f5bdb0b7d343ed9964e8fde369bedf8732d56903",
+     "hidden": false,
+     "values": {
+      "semantic": 1
+     }
+    },
+    {
+     "name": "spacing/150",
+     "type": "FLOAT",
+     "key": "6ed0f8d666ef2cdae909eec150c312c7afd4bd1b",
+     "hidden": false,
+     "values": {
+      "semantic": 24
+     }
+    },
+    {
+     "name": "spacing/075",
+     "type": "FLOAT",
+     "key": "b5ffc4af5ef26bb8076655a743b7d363afa58162",
+     "hidden": false,
+     "values": {
+      "semantic": 12
+     }
+    },
+    {
+     "name": "spacing/100",
+     "type": "FLOAT",
+     "key": "d02392ebb36d2b9f7b6dbdf82a69bcebadf3a9ee",
+     "hidden": false,
+     "values": {
+      "semantic": 16
+     }
+    },
+    {
+     "name": "spacing/050",
+     "type": "FLOAT",
+     "key": "ea5d2a8f460c52029fed5c4788f32c399dbf2c3d",
+     "hidden": false,
+     "values": {
+      "semantic": 8
+     }
+    },
+    {
+     "name": "spacing/025",
+     "type": "FLOAT",
+     "key": "5a8af3c0d7d5aa3349925ce7b0b4b92714f64dde",
+     "hidden": false,
+     "values": {
+      "semantic": 4
+     }
+    },
+    {
+     "name": "spacing/500",
+     "type": "FLOAT",
+     "key": "ac67f0eec1e63526eca8bd419b83f21b7abda2cd",
+     "hidden": false,
+     "values": {
+      "semantic": 80
+     }
+    },
+    {
+     "name": "spacing/450",
+     "type": "FLOAT",
+     "key": "5bbb0a9451f12f0ae32c981d312d89ce0be78199",
+     "hidden": false,
+     "values": {
+      "semantic": 72
+     }
+    },
+    {
+     "name": "spacing/037",
+     "type": "FLOAT",
+     "key": "dfa391e5d3e6eec5f606e7e4147cb11f251cc9a7",
+     "hidden": false,
+     "values": {
+      "semantic": 6
+     }
+    },
+    {
+     "name": "spacing/400",
+     "type": "FLOAT",
+     "key": "b9a5660b39132d949c688376f801157f0613c1c5",
+     "hidden": false,
+     "values": {
+      "semantic": 64
+     }
+    },
+    {
+     "name": "spacing/125",
+     "type": "FLOAT",
+     "key": "a8d95df09232039adb49b7a2af7e4ada2077fff8",
+     "hidden": false,
+     "values": {
+      "semantic": 20
+     }
+    },
+    {
+     "name": "spacing/550",
+     "type": "FLOAT",
+     "key": "857d8022c523641399323e4194b5aaafbadee67f",
+     "hidden": false,
+     "values": {
+      "semantic": 88
+     }
+    },
+    {
+     "name": "spacing/200",
+     "type": "FLOAT",
+     "key": "fc8f898b5a791504e38f6782a83ec984a58ff470",
+     "hidden": false,
+     "values": {
+      "semantic": 32
+     }
+    },
+    {
+     "name": "spacing/350",
+     "type": "FLOAT",
+     "key": "f38abbde726ac25b68f165812ba2d7dbf750053e",
+     "hidden": false,
+     "values": {
+      "semantic": 56
+     }
+    },
+    {
+     "name": "spacing/250",
+     "type": "FLOAT",
+     "key": "06eb59f6e62135e591daaa04f587e2c157b45bff",
+     "hidden": false,
+     "values": {
+      "semantic": 40
+     }
+    },
+    {
+     "name": "spacing/225",
+     "type": "FLOAT",
+     "key": "e56a7e18f33d7edc1f0888ce29162926d02b51a8",
+     "hidden": false,
+     "values": {
+      "semantic": 36
+     }
+    },
+    {
+     "name": "spacing/300",
+     "type": "FLOAT",
+     "key": "8c5c56324c0210e858b5b94b3d515a39eb0c0c1a",
+     "hidden": false,
+     "values": {
+      "semantic": 48
+     }
+    },
+    {
+     "name": "spacing/none",
+     "type": "FLOAT",
+     "key": "898941dc4c0bffb6e5ccd5bf7280f2114104b896",
+     "hidden": false,
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "spacing/012",
+     "type": "FLOAT",
+     "key": "1d59364ecfb085df7323c0a77b9b00c0dcb24498",
+     "hidden": false,
+     "values": {
+      "semantic": 2
+     }
+    },
+    {
+     "name": "border-radius/none",
+     "type": "FLOAT",
+     "key": "9c46c51cfbc78e6de97e87d0a24ff456b7d3b9dd",
+     "hidden": false,
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "border-radius/2xs",
+     "type": "FLOAT",
+     "key": "9d4e94df75be98ec0c88a5921013e50bfd9458bd",
+     "hidden": false,
+     "values": {
+      "semantic": 2
+     }
+    },
+    {
+     "name": "spacing/062",
+     "type": "FLOAT",
+     "key": "c9e96b65c2398575f8bc5d33fb7188735349d001",
+     "hidden": false,
+     "values": {
+      "semantic": 10
+     }
+    },
+    {
+     "name": "shadow/xs/blur",
+     "type": "FLOAT",
+     "key": "fd2c9e8c0f329a23f9c065900851313a6a86c506",
+     "hidden": false,
+     "description": "Blur radius for default card shadow",
+     "values": {
+      "semantic": 6
+     }
+    },
+    {
+     "name": "shadow/xs/spread",
+     "type": "FLOAT",
+     "key": "18f03bb536a4deebcb69a30a8c6e0d6328065b3f",
+     "hidden": false,
+     "description": "Spread for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/xs/offset-x",
+     "type": "FLOAT",
+     "key": "141968d330a613b57a1cbbb8c4d090cd2fe9fe35",
+     "hidden": false,
+     "description": "Horizontal offset for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/xs/offset-y",
+     "type": "FLOAT",
+     "key": "f9a59759cb0c686c4ee27dbc499c489416c6660a",
+     "hidden": false,
+     "description": "Vertical offset for default card shadow",
+     "values": {
+      "semantic": 2
+     }
+    },
+    {
+     "name": "shadow/xxs/blur",
+     "type": "FLOAT",
+     "key": "9c7a42295164fb0ebd07a6dbd7e8da313a6541e9",
+     "hidden": false,
+     "description": "Blur radius for default card shadow",
+     "values": {
+      "semantic": 4
+     }
+    },
+    {
+     "name": "shadow/xxs/spread",
+     "type": "FLOAT",
+     "key": "d9a9292d04de985d5fb242c26a419629ca2cfbfb",
+     "hidden": false,
+     "description": "Spread for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/xxs/offset-x",
+     "type": "FLOAT",
+     "key": "defd20e738e488c7f1ddb787823579a5145bd0df",
+     "hidden": false,
+     "description": "Horizontal offset for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/xxs/offset-y",
+     "type": "FLOAT",
+     "key": "b13acfee42ba81208de4d193fcb9e03c4b7956fd",
+     "hidden": false,
+     "description": "Vertical offset for default card shadow",
+     "values": {
+      "semantic": 1
+     }
+    },
+    {
+     "name": "shadow/sm/offset-x",
+     "type": "FLOAT",
+     "key": "ffe75b109a058981152dedbc2d1632788addd7c8",
+     "hidden": false,
+     "description": "Horizontal offset for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/sm/offset-y",
+     "type": "FLOAT",
+     "key": "a759eb8d93b56af91bbacf9c6df11680b0c5115a",
+     "hidden": false,
+     "description": "Vertical offset for default card shadow",
+     "values": {
+      "semantic": 4
+     }
+    },
+    {
+     "name": "shadow/sm/blur",
+     "type": "FLOAT",
+     "key": "af7880d28dfbdb3dfd3f10492d4d082af8c6346c",
+     "hidden": false,
+     "description": "Blur radius for default card shadow",
+     "values": {
+      "semantic": 8
+     }
+    },
+    {
+     "name": "shadow/sm/spread",
+     "type": "FLOAT",
+     "key": "35b10f0ad5a7c4b29dfe46244fbdfa6282f55e0f",
+     "hidden": false,
+     "description": "Spread for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/md/offset-x",
+     "type": "FLOAT",
+     "key": "047aaa3a2efce3118065e598dfabc02591b40cf3",
+     "hidden": false,
+     "description": "Horizontal offset for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/md/offset-y",
+     "type": "FLOAT",
+     "key": "47ab461098eae4ee8585a9fd912f4d47f75b3e0a",
+     "hidden": false,
+     "description": "Vertical offset for default card shadow",
+     "values": {
+      "semantic": 4
+     }
+    },
+    {
+     "name": "shadow/md/blur",
+     "type": "FLOAT",
+     "key": "ca0e6eb40ee9784d2b3fe63c0a18f87d40080a21",
+     "hidden": false,
+     "description": "Blur radius for default card shadow",
+     "values": {
+      "semantic": 12
+     }
+    },
+    {
+     "name": "shadow/md/spread",
+     "type": "FLOAT",
+     "key": "d7a1fda7cf0c2b0eefba0fe2a43975c5e5a54683",
+     "hidden": false,
+     "description": "Spread for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/lg/offset-x",
+     "type": "FLOAT",
+     "key": "5f771554613c57ba73365bf95466de99d9a50894",
+     "hidden": false,
+     "description": "Horizontal offset for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/lg/offset-y",
+     "type": "FLOAT",
+     "key": "d0ca90c663e8f51135132a3e64ef4db7a13fe2a9",
+     "hidden": false,
+     "description": "Vertical offset for default card shadow",
+     "values": {
+      "semantic": 4
+     }
+    },
+    {
+     "name": "shadow/lg/blur",
+     "type": "FLOAT",
+     "key": "1ce145638f102478ce512cb1ded81de3829a5dfc",
+     "hidden": false,
+     "description": "Blur radius for default card shadow",
+     "values": {
+      "semantic": 16
+     }
+    },
+    {
+     "name": "shadow/lg/spread",
+     "type": "FLOAT",
+     "key": "a92b21a9fb9e15fcdac0708fa005b85df1c73cd5",
+     "hidden": false,
+     "description": "Spread for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/xl/offset-x",
+     "type": "FLOAT",
+     "key": "99084f624faef19ffab185eafbd318277e170138",
+     "hidden": false,
+     "description": "Horizontal offset for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/xl/offset-y",
+     "type": "FLOAT",
+     "key": "075ff2f410ea29db9ddd793da80e6f880b05aa0e",
+     "hidden": false,
+     "description": "Vertical offset for default card shadow",
+     "values": {
+      "semantic": 6
+     }
+    },
+    {
+     "name": "shadow/xl/blur",
+     "type": "FLOAT",
+     "key": "e018eb24ccc2dcaf561d41cbb91fd261972b631f",
+     "hidden": false,
+     "description": "Blur radius for default card shadow",
+     "values": {
+      "semantic": 20
+     }
+    },
+    {
+     "name": "shadow/xl/spread",
+     "type": "FLOAT",
+     "key": "1b43680c2163f06513e8be77e1044a5823a4d702",
+     "hidden": false,
+     "description": "Spread for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/xxl/offset-x",
+     "type": "FLOAT",
+     "key": "bbda7a7daf420385773ba46db944259d62092452",
+     "hidden": false,
+     "description": "Horizontal offset for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    },
+    {
+     "name": "shadow/xxl/offset-y",
+     "type": "FLOAT",
+     "key": "ab8ca341d8423611d5112cf8cd317817afd3e9ad",
+     "hidden": false,
+     "description": "Vertical offset for default card shadow",
+     "values": {
+      "semantic": 8
+     }
+    },
+    {
+     "name": "shadow/xxl/blur",
+     "type": "FLOAT",
+     "key": "7836464e2b2317b86fa30386952b5d736da5363f",
+     "hidden": false,
+     "description": "Blur radius for default card shadow",
+     "values": {
+      "semantic": 24
+     }
+    },
+    {
+     "name": "shadow/xxl/spread",
+     "type": "FLOAT",
+     "key": "fec2e850ee785d77e6f6b5c2f46db8d1b04a093c",
+     "hidden": false,
+     "description": "Spread for default card shadow",
+     "values": {
+      "semantic": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "primitives",
+   "key": "5da2027c1d63b3cadf2de0ca7e68b5aae86cd628",
+   "modes": [
+    "primitives"
+   ],
+   "defaultMode": "primitives",
+   "variables": [
+    {
+     "name": "color/red/100",
+     "type": "COLOR",
+     "key": "6c4664b3ad6c13f5422cb1b52de92f0a4297830a",
+     "hidden": false,
+     "values": {
+      "primitives": "#fff8f6"
+     }
+    },
+    {
+     "name": "color/red/200",
+     "type": "COLOR",
+     "key": "38e761a1554a0cc6bdd053c8b34fb7b130d4afa5",
+     "hidden": false,
+     "values": {
+      "primitives": "#fbe1da"
+     }
+    },
+    {
+     "name": "color/red/300",
+     "type": "COLOR",
+     "key": "b9872ae7bddef943de8b8b54ad3d1563a15a9bf1",
+     "hidden": false,
+     "values": {
+      "primitives": "#ffc2c2"
+     }
+    },
+    {
+     "name": "color/red/400",
+     "type": "COLOR",
+     "key": "145c50e32df7fcb2b9d151dbf37a52b4ba007ba4",
+     "hidden": false,
+     "values": {
+      "primitives": "#ea8888"
+     }
+    },
+    {
+     "name": "color/red/500",
+     "type": "COLOR",
+     "key": "8695af9307201eca433d81b11fc984643fd3ae72",
+     "hidden": false,
+     "values": {
+      "primitives": "#fc6767"
+     }
+    },
+    {
+     "name": "color/red/600",
+     "type": "COLOR",
+     "key": "26caff603e3d265ec4a7c095c12b35cc991e05b0",
+     "hidden": false,
+     "values": {
+      "primitives": "#d94444"
+     }
+    },
+    {
+     "name": "color/red/700",
+     "type": "COLOR",
+     "key": "8bf46ccd3332f065628d3c67e347c26375929340",
+     "hidden": false,
+     "values": {
+      "primitives": "#da1515"
+     }
+    },
+    {
+     "name": "color/red/800",
+     "type": "COLOR",
+     "key": "6a0d6c4028be9ae447f3480f09a0545f2d2d6d93",
+     "hidden": false,
+     "values": {
+      "primitives": "#b80000"
+     }
+    },
+    {
+     "name": "color/red/900",
+     "type": "COLOR",
+     "key": "42daa97f46c0d474924bee7583d1ee8d12d85da2",
+     "hidden": false,
+     "values": {
+      "primitives": "#990000"
+     }
+    },
+    {
+     "name": "color/blue/100",
+     "type": "COLOR",
+     "key": "4215239b9274c690e9a9f709eef4528b7966328e",
+     "hidden": false,
+     "values": {
+      "primitives": "#d9f6fa"
+     }
+    },
+    {
+     "name": "color/blue/200",
+     "type": "COLOR",
+     "key": "a2b4c871c5e72c6a712bda671f89906c69a7e713",
+     "hidden": false,
+     "values": {
+      "primitives": "#dff3f9"
+     }
+    },
+    {
+     "name": "color/blue/300",
+     "type": "COLOR",
+     "key": "8b01e7c521afc281ed5694c8c3c369c3b6f01499",
+     "hidden": false,
+     "values": {
+      "primitives": "#b2ebf2"
+     }
+    },
+    {
+     "name": "color/blue/400",
+     "type": "COLOR",
+     "key": "4f7f91ffd2dde2991313c226e107a91448685ad8",
+     "hidden": false,
+     "values": {
+      "primitives": "#82c0d2"
+     }
+    },
+    {
+     "name": "color/blue/600",
+     "type": "COLOR",
+     "key": "f1988077485ef9022b0a7265db3715d14050c20a",
+     "hidden": false,
+     "values": {
+      "primitives": "#095f87"
+     }
+    },
+    {
+     "name": "color/blue/700",
+     "type": "COLOR",
+     "key": "88e59154b4163969c2631950a92887febf6ca503",
+     "hidden": false,
+     "values": {
+      "primitives": "#05344a"
+     }
+    },
+    {
+     "name": "color/blue/800",
+     "type": "COLOR",
+     "key": "adf9e490d8a5c7bf18880827f40b6ce32f15569f",
+     "hidden": false,
+     "values": {
+      "primitives": "#021039"
+     }
+    },
+    {
+     "name": "color/brown/100",
+     "type": "COLOR",
+     "key": "083ba65a454f8ef5d0f48a1c909861773ad1427a",
+     "hidden": false,
+     "values": {
+      "primitives": "#fefafb"
+     }
+    },
+    {
+     "name": "color/brown/200",
+     "type": "COLOR",
+     "key": "3f94f53b14cf5d5f7a28d008b45785c1bdcd3938",
+     "hidden": false,
+     "values": {
+      "primitives": "#fcf8f7"
+     }
+    },
+    {
+     "name": "color/brown/300",
+     "type": "COLOR",
+     "key": "28982ce02436f99b9274743e59c7883fda7f9cb1",
+     "hidden": false,
+     "values": {
+      "primitives": "#faf8f2"
+     }
+    },
+    {
+     "name": "color/brown/400",
+     "type": "COLOR",
+     "key": "3e7ca6ee1ace6d25a54bbf624568eae4f3cb7ffa",
+     "hidden": false,
+     "description": "Interactive accent color",
+     "values": {
+      "primitives": "#f8f3e7"
+     }
+    },
+    {
+     "name": "color/brown/500",
+     "type": "COLOR",
+     "key": "30977c0cbb0d9ff60b4bf63323926696f32d8c25",
+     "hidden": false,
+     "values": {
+      "primitives": "#ede8e0"
+     }
+    },
+    {
+     "name": "color/brown/600",
+     "type": "COLOR",
+     "key": "a77dd8bfee937dacb5212e122752ea8d9ce40361",
+     "hidden": false,
+     "values": {
+      "primitives": "#d0cec4"
+     }
+    },
+    {
+     "name": "color/brown/700",
+     "type": "COLOR",
+     "key": "b8cf3b7dc76c16e755e963f5e629bddc59910bc4",
+     "hidden": false,
+     "values": {
+      "primitives": "#b2b2a8"
+     }
+    },
+    {
+     "name": "color/brown/800",
+     "type": "COLOR",
+     "key": "90734fc42c9050b5c9dbbceb2b9b6b0ee79d40f0",
+     "hidden": false,
+     "values": {
+      "primitives": "#92958c"
+     }
+    },
+    {
+     "name": "color/green/100",
+     "type": "COLOR",
+     "key": "8d0ce6b6919890c948130948f8e20e2dc5a0a526",
+     "hidden": false,
+     "values": {
+      "primitives": "#e0f3df"
+     }
+    },
+    {
+     "name": "color/green/200",
+     "type": "COLOR",
+     "key": "cb657d84056cc240f1ec8c7ce4e165a73696daf3",
+     "hidden": false,
+     "values": {
+      "primitives": "#c3e2c3"
+     }
+    },
+    {
+     "name": "color/green/300",
+     "type": "COLOR",
+     "key": "74af9cb6c4c824ee881383d6499bcd8a509ab343",
+     "hidden": false,
+     "values": {
+      "primitives": "#a8d1a8"
+     }
+    },
+    {
+     "name": "color/green/400",
+     "type": "COLOR",
+     "key": "aab98ece6aa22c27225a073e4a39b38eb60538b8",
+     "hidden": false,
+     "values": {
+      "primitives": "#8cbf8a"
+     }
+    },
+    {
+     "name": "color/green/500",
+     "type": "COLOR",
+     "key": "53b4affb3531e1b976599b737f908895fbf1ba7d",
+     "hidden": false,
+     "values": {
+      "primitives": "#6fab6d"
+     }
+    },
+    {
+     "name": "color/green/600",
+     "type": "COLOR",
+     "key": "eb7aec073bca8c91de1888dcafb4b9057fb6f406",
+     "hidden": false,
+     "values": {
+      "primitives": "#51964e"
+     }
+    },
+    {
+     "name": "color/green/700",
+     "type": "COLOR",
+     "key": "73b5563ef31f4e3b1d9cf797784fb603147b4ba1",
+     "hidden": false,
+     "values": {
+      "primitives": "#307f2d"
+     }
+    },
+    {
+     "name": "color/green/800",
+     "type": "COLOR",
+     "key": "8d12876b0f18f6eb7f310c06746fa98d8f99e3c1",
+     "hidden": false,
+     "values": {
+      "primitives": "#066605"
+     }
+    },
+    {
+     "name": "color/green/900",
+     "type": "COLOR",
+     "key": "f8159c400339e58f50b2d3560dc1180e8e30d41a",
+     "hidden": false,
+     "values": {
+      "primitives": "#044e03"
+     }
+    },
+    {
+     "name": "color/orange/100",
+     "type": "COLOR",
+     "key": "77e40ac8099fc3180fd69ad13b72a6488a98a510",
+     "hidden": false,
+     "values": {
+      "primitives": "#f6f2e9"
+     }
+    },
+    {
+     "name": "color/orange/200",
+     "type": "COLOR",
+     "key": "c1d80785bc4d5e8410f87881e24fc049fa6271d7",
+     "hidden": false,
+     "values": {
+      "primitives": "#ffd1ab"
+     }
+    },
+    {
+     "name": "color/orange/300",
+     "type": "COLOR",
+     "key": "e220ac3c527568bed9635f4c24356888e168562e",
+     "hidden": false,
+     "values": {
+      "primitives": "#f9a667"
+     }
+    },
+    {
+     "name": "color/orange/400",
+     "type": "COLOR",
+     "key": "e7b41f01a110267e499b8217958eb1e18123568d",
+     "hidden": false,
+     "values": {
+      "primitives": "#fb883b"
+     }
+    },
+    {
+     "name": "color/orange/500",
+     "type": "COLOR",
+     "key": "fe41dd36b21d84a64a1e4368a239d8ea4e0239b3",
+     "hidden": false,
+     "values": {
+      "primitives": "#ff612b"
+     }
+    },
+    {
+     "name": "color/orange/600",
+     "type": "COLOR",
+     "key": "bdb814583ceb847d11452e99d4ff727a6579c2ec",
+     "hidden": false,
+     "values": {
+      "primitives": "#e25f32"
+     }
+    },
+    {
+     "name": "color/orange/700",
+     "type": "COLOR",
+     "key": "e94d54c9baa73ae36deeb5141831f182a9ba2385",
+     "hidden": false,
+     "values": {
+      "primitives": "#d74120"
+     }
+    },
+    {
+     "name": "color/orange/800",
+     "type": "COLOR",
+     "key": "0af66bd77db7cdc89658e3498fb76f752293ae7b",
+     "hidden": false,
+     "values": {
+      "primitives": "#c93919"
+     }
+    },
+    {
+     "name": "color/orange/900",
+     "type": "COLOR",
+     "key": "ea32409381b6ead26cf286e294c9221e60d93791",
+     "hidden": false,
+     "values": {
+      "primitives": "#b83c20"
+     }
+    },
+    {
+     "name": "color/white",
+     "type": "COLOR",
+     "key": "8fc5ddac71fdae8361caaf2068f0898d446b7b1d",
+     "hidden": false,
+     "description": "Default color for the body background, cards, accordions, and sections.",
+     "values": {
+      "primitives": "#ffffff"
+     }
+    },
+    {
+     "name": "color/neutral/50",
+     "type": "COLOR",
+     "key": "1e576804b1231891a0006cd19e66972d5d9ad7d0",
+     "hidden": false,
+     "values": {
+      "primitives": "#fafafa"
+     }
+    },
+    {
+     "name": "color/neutral/100",
+     "type": "COLOR",
+     "key": "248e65cbcf444ebf00a0b41b181736c920715b59",
+     "hidden": false,
+     "values": {
+      "primitives": "#f3f3f3"
+     }
+    },
+    {
+     "name": "color/neutral/200",
+     "type": "COLOR",
+     "key": "5237198ffe248321e0bcac5a2f31f76bfe896874",
+     "hidden": false,
+     "values": {
+      "primitives": "#e7e6e4"
+     }
+    },
+    {
+     "name": "color/neutral/300",
+     "type": "COLOR",
+     "key": "5b681194ec21ef4cd0b505d1639be6116ecb38e0",
+     "hidden": false,
+     "values": {
+      "primitives": "#cecdca"
+     }
+    },
+    {
+     "name": "color/neutral/400",
+     "type": "COLOR",
+     "key": "8f7234d512ac1b9e0ce0964ad47277f7ed91c019",
+     "hidden": false,
+     "values": {
+      "primitives": "#989790"
+     }
+    },
+    {
+     "name": "color/neutral/500",
+     "type": "COLOR",
+     "key": "1daab919dd8f4ebbf657303e5879740af7d06b5f",
+     "hidden": false,
+     "values": {
+      "primitives": "#7f7e79"
+     }
+    },
+    {
+     "name": "color/neutral/600",
+     "type": "COLOR",
+     "key": "6a407da577dd8810dd868a858235ecc277395d4f",
+     "hidden": false,
+     "values": {
+      "primitives": "#6d6f70"
+     }
+    },
+    {
+     "name": "color/neutral/700",
+     "type": "COLOR",
+     "key": "02d209617ade7ea081cc5b5b47bf8ac8a543ca26",
+     "hidden": false,
+     "values": {
+      "primitives": "#504f4a"
+     }
+    },
+    {
+     "name": "color/neutral/800",
+     "type": "COLOR",
+     "key": "ae7d341509a2bd49bed927312fc28698a2453da3",
+     "hidden": false,
+     "values": {
+      "primitives": "#3d3c38"
+     }
+    },
+    {
+     "name": "color/neutral/900",
+     "type": "COLOR",
+     "key": "ed6ed885df69ad4605baa3cdab195cba7f767f6b",
+     "hidden": false,
+     "values": {
+      "primitives": "#232220"
+     }
+    },
+    {
+     "name": "color/black",
+     "type": "COLOR",
+     "key": "28456756774d21e0d52b4704feb0f8f09d54d430",
+     "hidden": false,
+     "values": {
+      "primitives": "#000000"
+     }
+    },
+    {
+     "name": "sizing/100",
+     "type": "FLOAT",
+     "key": "d4e2cbd39fd3c436c277cc5bd4fa6b24859d0a0e",
+     "hidden": false,
+     "values": {
+      "primitives": 16
+     }
+    },
+    {
+     "name": "sizing/125",
+     "type": "FLOAT",
+     "key": "68068584ede12fc9e6cfa027746d88fe12256aa9",
+     "hidden": false,
+     "values": {
+      "primitives": 20
+     }
+    },
+    {
+     "name": "sizing/150",
+     "type": "FLOAT",
+     "key": "c9ef1b926d6cb411fe078fdbc184b8bbdea44cf8",
+     "hidden": false,
+     "values": {
+      "primitives": 24
+     }
+    },
+    {
+     "name": "sizing/175",
+     "type": "FLOAT",
+     "key": "3015f342afb46adb3227ffa864fb21a8d6e200e2",
+     "hidden": false,
+     "values": {
+      "primitives": 28
+     }
+    },
+    {
+     "name": "sizing/200",
+     "type": "FLOAT",
+     "key": "03805e078611fc746a75201991bdd8cfc3a65851",
+     "hidden": false,
+     "values": {
+      "primitives": 32
+     }
+    },
+    {
+     "name": "sizing/225",
+     "type": "FLOAT",
+     "key": "b0888af85b84462b71d68727df4b86e3f085f66f",
+     "hidden": false,
+     "values": {
+      "primitives": 36
+     }
+    },
+    {
+     "name": "sizing/250",
+     "type": "FLOAT",
+     "key": "53dac5d3b19092a7d4931605b2eed1066227972e",
+     "hidden": false,
+     "values": {
+      "primitives": 40
+     }
+    },
+    {
+     "name": "sizing/275",
+     "type": "FLOAT",
+     "key": "49bdb83a21487827c32ecb24503ff0e7ad57eaea",
+     "hidden": false,
+     "values": {
+      "primitives": 44
+     }
+    },
+    {
+     "name": "sizing/300",
+     "type": "FLOAT",
+     "key": "ca0e3df0f20ff4593dafbd6982aa3573cec6d516",
+     "hidden": false,
+     "values": {
+      "primitives": 48
+     }
+    },
+    {
+     "name": "sizing/350",
+     "type": "FLOAT",
+     "key": "bf3f40f63f776175fe46fa3a2629559998cf61e5",
+     "hidden": false,
+     "values": {
+      "primitives": 56
+     }
+    },
+    {
+     "name": "sizing/450",
+     "type": "FLOAT",
+     "key": "4a69a4ee7e80e5de0fb1bb8b038db7feb63f6988",
+     "hidden": false,
+     "values": {
+      "primitives": 72
+     }
+    },
+    {
+     "name": "sizing/1700",
+     "type": "FLOAT",
+     "key": "c70dc60f8e03af479a0d5f9ed1b7b0776d9d96b8",
+     "hidden": false,
+     "values": {
+      "primitives": 272
+     }
+    },
+    {
+     "name": "sizing/075",
+     "type": "FLOAT",
+     "key": "131715ce00842e41cf2daf62ac8686cb6d0d73b9",
+     "hidden": false,
+     "values": {
+      "primitives": 12
+     }
+    },
+    {
+     "name": "opacity/10",
+     "type": "FLOAT",
+     "key": "dad9d606f8682e0791183bfe845ece7f2516c51b",
+     "hidden": false,
+     "values": {
+      "primitives": 10
+     }
+    },
+    {
+     "name": "opacity/20",
+     "type": "FLOAT",
+     "key": "3b9025c5b401f962cba70fb2c86446c12fed7742",
+     "hidden": false,
+     "values": {
+      "primitives": 20
+     }
+    },
+    {
+     "name": "opacity/30",
+     "type": "FLOAT",
+     "key": "4b0d5fa686aef38a0a488b52a64fac7b56159f38",
+     "hidden": false,
+     "values": {
+      "primitives": 30
+     }
+    },
+    {
+     "name": "opacity/40",
+     "type": "FLOAT",
+     "key": "21b59d211b8150600647a6faf44e282547eacbae",
+     "hidden": false,
+     "values": {
+      "primitives": 40
+     }
+    },
+    {
+     "name": "opacity/50",
+     "type": "FLOAT",
+     "key": "fcb706a3199b2500b836ebaafd229bdab45f2ca8",
+     "hidden": false,
+     "values": {
+      "primitives": 50
+     }
+    },
+    {
+     "name": "opacity/60",
+     "type": "FLOAT",
+     "key": "da331ffcb883a5649c5e4b8f71b99483ac4051e3",
+     "hidden": false,
+     "values": {
+      "primitives": 60
+     }
+    },
+    {
+     "name": "opacity/70",
+     "type": "FLOAT",
+     "key": "24258386e9c156f031f8c49f8b40857a444674ee",
+     "hidden": false,
+     "values": {
+      "primitives": 70
+     }
+    },
+    {
+     "name": "opacity/80",
+     "type": "FLOAT",
+     "key": "2ffb54e8a4b15a847334759348267d739284df2e",
+     "hidden": false,
+     "values": {
+      "primitives": 80
+     }
+    },
+    {
+     "name": "opacity/90",
+     "type": "FLOAT",
+     "key": "c0ebf7cd6d5f0c7053b15dbe1ed01480751aa4ce",
+     "hidden": false,
+     "values": {
+      "primitives": 90
+     }
+    },
+    {
+     "name": "color/yellow/100",
+     "type": "COLOR",
+     "key": "b0d1dd3027ab4b93c086dcf41b73d71051353721",
+     "hidden": false,
+     "values": {
+      "primitives": "#fef9ea"
+     }
+    },
+    {
+     "name": "color/yellow/200",
+     "type": "COLOR",
+     "key": "5a5982a3561ce1b8f8834b6e78a51a37d91636ff",
+     "hidden": false,
+     "values": {
+      "primitives": "#ffe8cd"
+     }
+    },
+    {
+     "name": "color/yellow/300",
+     "type": "COLOR",
+     "key": "8fc79dd3740fc213fda11bbc5526713609f49063",
+     "hidden": false,
+     "values": {
+      "primitives": "#f6dc88"
+     }
+    },
+    {
+     "name": "color/yellow/400",
+     "type": "COLOR",
+     "key": "c48b127ea80cf873d9c976de5115071447df6c12",
+     "hidden": false,
+     "values": {
+      "primitives": "#f5d065"
+     }
+    },
+    {
+     "name": "color/yellow/500",
+     "type": "COLOR",
+     "key": "510a2942d187c34739631ee444405246984497c0",
+     "hidden": false,
+     "values": {
+      "primitives": "#f5b700"
+     }
+    },
+    {
+     "name": "color/yellow/600",
+     "type": "COLOR",
+     "key": "953bb45972d3d9d8ffbb6a1d8e0116727582f03d",
+     "hidden": false,
+     "values": {
+      "primitives": "#e3a904"
+     }
+    },
+    {
+     "name": "color/yellow/700",
+     "type": "COLOR",
+     "key": "d9135af2b80da4dc4eb67093128791c54bf17cf1",
+     "hidden": false,
+     "values": {
+      "primitives": "#fd602b"
+     }
+    },
+    {
+     "name": "color/yellow/800",
+     "type": "COLOR",
+     "key": "ffd12b040cac50b7665752d373f19993832158b2",
+     "hidden": false,
+     "values": {
+      "primitives": "#aa7f05"
+     }
+    },
+    {
+     "name": "color/yellow/900",
+     "type": "COLOR",
+     "key": "d8f64bc3fe2ce5d05556a1507daf948e74f1dee0",
+     "hidden": false,
+     "values": {
+      "primitives": "#826100"
+     }
+    },
+    {
+     "name": "color/neutral-alpha/16",
+     "type": "COLOR",
+     "key": "84898d09cb9f7d31fa37e88d637f6d35f28b6e3a",
+     "hidden": false,
+     "values": {
+      "primitives": "#3d3c3829"
+     }
+    },
+    {
+     "name": "color/neutral-alpha/86",
+     "type": "COLOR",
+     "key": "573e8191a5aa08297fbc9a1b17c57bd98a28884b",
+     "hidden": false,
+     "values": {
+      "primitives": "#3d3c38db"
+     }
+    },
+    {
+     "name": "typography/font-family/sans",
+     "type": "STRING",
+     "key": "900b6eeaac5e83bb6b8dc497e38422a1eabe9a8f",
+     "hidden": false,
+     "description": "San serif font family for general purpose",
+     "values": {
+      "primitives": "Enterprise Sans VF"
+     }
+    },
+    {
+     "name": "typography/font-family/serif",
+     "type": "STRING",
+     "key": "2e676aadd0f8409cef4211e4aab0ca38ade03d11",
+     "hidden": false,
+     "description": "Serif font family for display purposes",
+     "values": {
+      "primitives": "Enterprise Serif Text VF"
+     }
+    },
+    {
+     "name": "typography/font-weight/bold",
+     "type": "STRING",
+     "key": "65c6601aeef89826ac4017a64725657d71256caf",
+     "hidden": false,
+     "values": {
+      "primitives": "Bold"
+     }
+    },
+    {
+     "name": "typography/font-weight/medium",
+     "type": "STRING",
+     "key": "f4ab3dff75e581ea7c6bfe8b532387731e054165",
+     "hidden": false,
+     "values": {
+      "primitives": "Medium"
+     }
+    },
+    {
+     "name": "typography/font-weight/regular",
+     "type": "STRING",
+     "key": "85a43b304785a31676fda97f8fecd0109a3c59aa",
+     "hidden": false,
+     "values": {
+      "primitives": "Regular"
+     }
+    },
+    {
+     "name": "typography/font-weight/semibold",
+     "type": "STRING",
+     "key": "580d0c2a91232c1b785f8a0c7f6d78aad1c40381",
+     "hidden": false,
+     "values": {
+      "primitives": "Semibold"
+     }
+    },
+    {
+     "name": "color/teal/500",
+     "type": "COLOR",
+     "key": "46d7aacff8bb07574aaf7b375464a2439ced4932",
+     "hidden": false,
+     "values": {
+      "primitives": "#00bed5"
+     }
+    },
+    {
+     "name": "color/blue/325",
+     "type": "COLOR",
+     "key": "a23e80909f5d040970341c28a1f28243fde0f598",
+     "hidden": false,
+     "values": {
+      "primitives": "#afe2ef"
+     }
+    },
+    {
+     "name": "color/blue/500",
+     "type": "COLOR",
+     "key": "bcc2a44c36649ff9099a57757eb5397b6f5f7ff7",
+     "hidden": false,
+     "values": {
+      "primitives": "#4e92af"
+     }
+    },
+    {
+     "name": "dataviz/turquoise",
+     "type": "COLOR",
+     "key": "cdcd8285de7ea06f4411ee2b6a38bd1ac899752c",
+     "hidden": false,
+     "values": {
+      "primitives": "#15a796"
+     }
+    },
+    {
+     "name": "dataviz/pink",
+     "type": "COLOR",
+     "key": "611695ddb7a822f14f92d79a3adb544696012487",
+     "hidden": false,
+     "values": {
+      "primitives": "#c72887"
+     }
+    },
+    {
+     "name": "dataviz/purple",
+     "type": "COLOR",
+     "key": "8a3e697fe4cc22e2c05d927d0eca16c21433b04f",
+     "hidden": false,
+     "values": {
+      "primitives": "#8061bc"
+     }
+    },
+    {
+     "name": "dataviz/tangerine",
+     "type": "COLOR",
+     "key": "cf1b782c2fcd621368c9f9d01aaf4265697aa478",
+     "hidden": false,
+     "values": {
+      "primitives": "#e4780c"
+     }
+    },
+    {
+     "name": "dataviz/sapphire",
+     "type": "COLOR",
+     "key": "a7b1848f026e40065626d8d9f4cd650ac647405b",
+     "hidden": false,
+     "values": {
+      "primitives": "#1e82cb"
+     }
+    }
+   ]
+  },
+  {
+   "name": "responsive",
+   "key": "21951b03d7837244456bc604c4a2f4ec7e9dddf8",
+   "modes": [
+    "desktop",
+    "tablet",
+    "mobile"
+   ],
+   "defaultMode": "desktop",
+   "variables": [
+    {
+     "name": "breakpoint",
+     "type": "FLOAT",
+     "key": "55c9db0689a051fb21cf980ce3724b5a5d4afb61",
+     "hidden": false,
+     "values": {
+      "desktop": 769,
+      "tablet": 768,
+      "mobile": 390
+     }
+    },
+    {
+     "name": "padding/xs",
+     "type": "FLOAT",
+     "key": "0f74279571fb68af25aa009a7473636e5f8cebdc",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/050"
+      },
+      "tablet": {
+       "alias": "spacing/050"
+      },
+      "mobile": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "padding/sm",
+     "type": "FLOAT",
+     "key": "50bbc8b88636f02374a49c135b0ff00dd7300c10",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/075"
+      },
+      "tablet": {
+       "alias": "spacing/075"
+      },
+      "mobile": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "padding/md",
+     "type": "FLOAT",
+     "key": "8847b49ea630b804946ca3645c189c90b765189d",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/100"
+      },
+      "tablet": {
+       "alias": "spacing/100"
+      },
+      "mobile": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "padding/lg",
+     "type": "FLOAT",
+     "key": "aabaa518c4b1dafaf7a436a430549db159aece5f",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/150"
+      },
+      "tablet": {
+       "alias": "spacing/150"
+      },
+      "mobile": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "padding/xl",
+     "type": "FLOAT",
+     "key": "7d38d0985ee092f90b8eee75c2aa012359fb25f5",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/200"
+      },
+      "tablet": {
+       "alias": "spacing/200"
+      },
+      "mobile": {
+       "alias": "spacing/200"
+      }
+     }
+    },
+    {
+     "name": "gap/xs",
+     "type": "FLOAT",
+     "key": "1bdd9b74a89a1b538d29099e660a35ade23ad998",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/025"
+      },
+      "tablet": {
+       "alias": "spacing/025"
+      },
+      "mobile": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "gap/sm",
+     "type": "FLOAT",
+     "key": "e300c86a18f7f54e3398b7d6bce4ad068973104a",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/050"
+      },
+      "tablet": {
+       "alias": "spacing/050"
+      },
+      "mobile": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "gap/md",
+     "type": "FLOAT",
+     "key": "ebd1bb82ca9af0fc1859ce62ef015379d88392bb",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/100"
+      },
+      "tablet": {
+       "alias": "spacing/100"
+      },
+      "mobile": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "gap/lg",
+     "type": "FLOAT",
+     "key": "81e2e0e35e7f335d8206aff0ac27fe2f73170493",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/150"
+      },
+      "tablet": {
+       "alias": "spacing/150"
+      },
+      "mobile": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "gap/xl",
+     "type": "FLOAT",
+     "key": "d633a5cbc451297e2577487513fd8c4cbb79413c",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/200"
+      },
+      "tablet": {
+       "alias": "spacing/200"
+      },
+      "mobile": {
+       "alias": "spacing/250"
+      }
+     }
+    },
+    {
+     "name": "gap/layout/group-gap",
+     "type": "FLOAT",
+     "key": "6f3dc57c31fb283f0467f25136fecf9ec02a6970",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/150"
+      },
+      "tablet": {
+       "alias": "spacing/150"
+      },
+      "mobile": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "gap/section/md",
+     "type": "FLOAT",
+     "key": "58ea5f8342276f3254b56eb983e359b13038f5ff",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/200"
+      },
+      "tablet": {
+       "alias": "spacing/200"
+      },
+      "mobile": {
+       "alias": "spacing/200"
+      }
+     }
+    },
+    {
+     "name": "gap/layout/margin-block",
+     "type": "FLOAT",
+     "key": "2951468b4fc16b33b5e994f10356b71a8672a18e",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/400"
+      },
+      "tablet": {
+       "alias": "spacing/250"
+      },
+      "mobile": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "gap/layout/margin-inline",
+     "type": "FLOAT",
+     "key": "3724bef3fee4fc3de2fb3bee52a91ba2287bd6fd",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/500"
+      },
+      "tablet": {
+       "alias": "spacing/250"
+      },
+      "mobile": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "gap/2xl",
+     "type": "FLOAT",
+     "key": "e31644b2a568e296f1f31b4d638042bee8e071b7",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/250"
+      },
+      "tablet": {
+       "alias": "spacing/250"
+      },
+      "mobile": {
+       "alias": "spacing/250"
+      }
+     }
+    },
+    {
+     "name": "padding/section",
+     "type": "FLOAT",
+     "key": "3bc43cf3cf69a1a7a13054c805873386525c1bc0",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/150"
+      },
+      "tablet": {
+       "alias": "sizing/150"
+      },
+      "mobile": {
+       "alias": "sizing/150"
+      }
+     }
+    },
+    {
+     "name": "gap/layout/horizontal",
+     "type": "FLOAT",
+     "key": "e58eecb41decb711e052bd513e1bb4ab02706421",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "sizing/200"
+      },
+      "tablet": {
+       "alias": "sizing/200"
+      },
+      "mobile": {
+       "alias": "sizing/200"
+      }
+     }
+    },
+    {
+     "name": "gap/layout/vertical",
+     "type": "FLOAT",
+     "key": "8b0e2f7cef726dffad63f43fd6d5f42665064975",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "sizing/200"
+      },
+      "tablet": {
+       "alias": "sizing/200"
+      },
+      "mobile": {
+       "alias": "sizing/200"
+      }
+     }
+    },
+    {
+     "name": "padding/layout/horizontal",
+     "type": "FLOAT",
+     "key": "9bf18aad6c336bd47573f6d0bee025bde66b2464",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "sizing/200"
+      },
+      "tablet": {
+       "alias": "sizing/200"
+      },
+      "mobile": {
+       "alias": "sizing/200"
+      }
+     }
+    },
+    {
+     "name": "padding/layout/vertical",
+     "type": "FLOAT",
+     "key": "6d4b924813a75ceb4f416225225c73b0f2a77ead",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "sizing/200"
+      },
+      "tablet": {
+       "alias": "sizing/200"
+      },
+      "mobile": {
+       "alias": "sizing/200"
+      }
+     }
+    },
+    {
+     "name": "gap/section/lg",
+     "type": "FLOAT",
+     "key": "8f1dc611b196cf778edf2b2e02f6147c6623c98a",
+     "hidden": false,
+     "values": {
+      "desktop": {
+       "alias": "spacing/300"
+      },
+      "tablet": {
+       "alias": "spacing/300"
+      },
+      "mobile": {
+       "alias": "spacing/300"
+      }
+     }
+    },
+    {
+     "name": "typography/heading/xl",
+     "type": "FLOAT",
+     "key": "1d258f163585f18bcd070cbeefa39afa769b2ded",
+     "hidden": false,
+     "values": {
+      "desktop": 36,
+      "tablet": 32,
+      "mobile": 32
+     }
+    },
+    {
+     "name": "typography/heading/lg",
+     "type": "FLOAT",
+     "key": "a1dfe7fc982c3d8f851d062398de9091d3a43a75",
+     "hidden": false,
+     "values": {
+      "desktop": 32,
+      "tablet": 29,
+      "mobile": 29
+     }
+    },
+    {
+     "name": "typography/heading/md",
+     "type": "FLOAT",
+     "key": "3086a813ffeafabfbf7da0a7e1a1b17ec0ab6150",
+     "hidden": false,
+     "values": {
+      "desktop": 29,
+      "tablet": 26,
+      "mobile": 26
+     }
+    },
+    {
+     "name": "typography/heading/sm",
+     "type": "FLOAT",
+     "key": "1d29885f83a16be8dd3f44fbf1e478fa63a5e4f3",
+     "hidden": false,
+     "values": {
+      "desktop": 26,
+      "tablet": 23,
+      "mobile": 23
+     }
+    },
+    {
+     "name": "typography/heading/xs",
+     "type": "FLOAT",
+     "key": "9461ca7ec661c6b6489d5f8cdb13ff794fbf6c86",
+     "hidden": false,
+     "values": {
+      "desktop": 23,
+      "tablet": 20,
+      "mobile": 20
+     }
+    },
+    {
+     "name": "typography/heading/2xs",
+     "type": "FLOAT",
+     "key": "85634322b7534c75f650a296d474d92beafa64ad",
+     "hidden": false,
+     "values": {
+      "desktop": 20,
+      "tablet": 18,
+      "mobile": 18
+     }
+    },
+    {
+     "name": "typography/body/xl",
+     "type": "FLOAT",
+     "key": "f8d719593abb43d59e0b9fa8e87c55bf9d0f80da",
+     "hidden": false,
+     "values": {
+      "desktop": 18,
+      "tablet": 16,
+      "mobile": 16
+     }
+    },
+    {
+     "name": "typography/body/lg",
+     "type": "FLOAT",
+     "key": "c8f356832e2ff3866d04ec27e1cf543c68480a1e",
+     "hidden": false,
+     "values": {
+      "desktop": 16,
+      "tablet": 14,
+      "mobile": 14
+     }
+    },
+    {
+     "name": "typography/body/md",
+     "type": "FLOAT",
+     "key": "3a58eb1a4262aac81ce69a2ab40ec0626e9aef10",
+     "hidden": false,
+     "values": {
+      "desktop": 14,
+      "tablet": 12,
+      "mobile": 12
+     }
+    },
+    {
+     "name": "typography/body/sm",
+     "type": "FLOAT",
+     "key": "28e929f0e8b211309ccf97b3a7d1a9860931ef2b",
+     "hidden": false,
+     "values": {
+      "desktop": 12,
+      "tablet": 11,
+      "mobile": 11
+     }
+    }
+   ]
+  },
+  {
+   "name": "color-mode",
+   "key": "d7b366a2203889b7927061bf6400433a956bb3b8",
+   "modes": [
+    "light",
+    "dark"
+   ],
+   "defaultMode": "light",
+   "variables": [
+    {
+     "name": "bg/page/default",
+     "type": "COLOR",
+     "key": "b2c4513f5f6b9b4463143707a67fe21fd59fdc48",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/white"
+      },
+      "dark": {
+       "alias": "color/black"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/brand-accent",
+     "type": "COLOR",
+     "key": "9dff0e1482a52e4e026518370a44653787c9b6dc",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/brown/300"
+      },
+      "dark": {
+       "alias": "color/neutral/900"
+      }
+     }
+    },
+    {
+     "name": "bg/action/primary",
+     "type": "COLOR",
+     "key": "422ad75406129fdedb879b3b050e653a748ae54b",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/800"
+      },
+      "dark": {
+       "alias": "color/white"
+      }
+     }
+    },
+    {
+     "name": "border/action/primary",
+     "type": "COLOR",
+     "key": "34c454f8a7680e4aa0179235ddf1d9b4c4b51a9d",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/800"
+      },
+      "dark": {
+       "alias": "color/white"
+      }
+     }
+    },
+    {
+     "name": "shadow/color",
+     "type": "COLOR",
+     "key": "2d3e564c4bcae4cb93db3cefcc840b6869c0f52c",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral-alpha/16"
+      },
+      "dark": {
+       "alias": "color/neutral-alpha/86"
+      }
+     }
+    },
+    {
+     "name": "content/base",
+     "type": "COLOR",
+     "key": "9081c93019bc50c426b1ed731cf162461c13d576",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/800"
+      },
+      "dark": {
+       "alias": "color/neutral/200"
+      }
+     }
+    },
+    {
+     "name": "content/brand",
+     "type": "COLOR",
+     "key": "4e3c1dddb146d17bca7f46b384d8b0f8b811a6d5",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/500"
+      },
+      "dark": {
+       "alias": "color/orange/500"
+      }
+     }
+    },
+    {
+     "name": "content/link",
+     "type": "COLOR",
+     "key": "17e1fe107f9306e02c4968490b3e8ac085ab70a9",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/blue/600"
+      },
+      "dark": {
+       "alias": "color/blue/400"
+      }
+     }
+    },
+    {
+     "name": "content/link-hover",
+     "type": "COLOR",
+     "key": "e85431ccda5538bcd068306ec3bf97fcd42defe1",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/blue/700"
+      },
+      "dark": {
+       "alias": "color/blue/300"
+      }
+     }
+    },
+    {
+     "name": "bg/action/brand-primary",
+     "type": "COLOR",
+     "key": "5b7c72562fad4116a8ee0384c293e738d84b1444",
+     "hidden": false,
+     "description": "Color used to give exta emphasis",
+     "values": {
+      "light": {
+       "alias": "color/orange/700"
+      },
+      "dark": {
+       "alias": "color/orange/700"
+      }
+     }
+    },
+    {
+     "name": "border/action/secondary",
+     "type": "COLOR",
+     "key": "9c4ceab4122dd690fb5ddaebe5af90423e0c42b4",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/800"
+      },
+      "dark": {
+       "alias": "color/white"
+      }
+     }
+    },
+    {
+     "name": "border/action/brand-primary",
+     "type": "COLOR",
+     "key": "603da252071ae2bc9446a101f2398d0be9a0b7b5",
+     "hidden": false,
+     "description": "Color used to give exta emphasis",
+     "values": {
+      "light": {
+       "alias": "color/orange/700"
+      },
+      "dark": {
+       "alias": "color/orange/700"
+      }
+     }
+    },
+    {
+     "name": "border/action/brand-secondary",
+     "type": "COLOR",
+     "key": "284a2c3ca09200cbc8d26101a0b1c0e68dc03582",
+     "hidden": false,
+     "description": "Color used to give exta emphasis",
+     "values": {
+      "light": {
+       "alias": "color/orange/700"
+      },
+      "dark": {
+       "alias": "color/orange/700"
+      }
+     }
+    },
+    {
+     "name": "content/action/brand-secondary",
+     "type": "COLOR",
+     "key": "cdec7298976e11201a8f2b7506808a912b3d451a",
+     "hidden": false,
+     "description": "Color used to give exta emphasis",
+     "values": {
+      "light": {
+       "alias": "color/orange/700"
+      },
+      "dark": {
+       "alias": "color/orange/700"
+      }
+     }
+    },
+    {
+     "name": "content/action/brand-primary",
+     "type": "COLOR",
+     "key": "56c3b8d1edf2f657bd51b3fa079bb1772e981aba",
+     "hidden": false,
+     "description": "Color used to give exta emphasis",
+     "values": {
+      "light": {
+       "alias": "bg/surface/base"
+      },
+      "dark": {
+       "alias": "bg/surface/base"
+      }
+     }
+    },
+    {
+     "name": "content/action/primary",
+     "type": "COLOR",
+     "key": "cc8c42b9210d09f4cb734d7f9d4d666ab8fd3017",
+     "hidden": false,
+     "description": "Color used to give exta emphasis",
+     "values": {
+      "light": {
+       "alias": "bg/surface/base"
+      },
+      "dark": {
+       "alias": "bg/surface/base"
+      }
+     }
+    },
+    {
+     "name": "content/action/secondary",
+     "type": "COLOR",
+     "key": "3388f260441e73b48a40276dc21f9c6c47edff75",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/800"
+      },
+      "dark": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "bg/action/secondary",
+     "type": "COLOR",
+     "key": "bb2732d86fda1394cc27781663d315a78b6dd650",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/white"
+      },
+      "dark": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "content/subtle",
+     "type": "COLOR",
+     "key": "f0a56cda2b311152c282752770f8f8934685db5b",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/600"
+      },
+      "dark": {
+       "alias": "color/neutral/300"
+      }
+     }
+    },
+    {
+     "name": "content/strong",
+     "type": "COLOR",
+     "key": "beeb6e7077a82fb5151d1026d7b3d3dd1c98b777",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/900"
+      },
+      "dark": {
+       "alias": "color/neutral/100"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/base",
+     "type": "COLOR",
+     "key": "d0c2bad4e28dd7720b4e3117e8792a5e48cd2e3e",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/white"
+      },
+      "dark": {
+       "alias": "color/black"
+      }
+     }
+    },
+    {
+     "name": "bg/action/brand-secondary",
+     "type": "COLOR",
+     "key": "ae06970836381dd935723775aad76eaf2bd21c8c",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/white"
+      },
+      "dark": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "content/action/secondary-hover",
+     "type": "COLOR",
+     "key": "baa2b0218472540c46b3702dc94868a48fee63e4",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/900"
+      },
+      "dark": {
+       "alias": "color/neutral/900"
+      }
+     }
+    },
+    {
+     "name": "border/action/secondary-hover",
+     "type": "COLOR",
+     "key": "d1f5b30731a21898bb563ba99c73f1c9789b53a5",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/900"
+      },
+      "dark": {
+       "alias": "color/white"
+      }
+     }
+    },
+    {
+     "name": "bg/field/default",
+     "type": "COLOR",
+     "key": "cad778c76995f8610e6e96aa45d6bcf57d3a765f",
+     "hidden": true,
+     "values": {
+      "light": {
+       "alias": "color/white"
+      },
+      "dark": {
+       "alias": "color/black"
+      }
+     }
+    },
+    {
+     "name": "bg/field/hover",
+     "type": "COLOR",
+     "key": "4a70ebcc3b8eb93ba1a52ddb458d8222a100c0f1",
+     "hidden": true,
+     "values": {
+      "light": {
+       "alias": "color/brown/400"
+      },
+      "dark": {
+       "alias": "color/neutral/700"
+      }
+     }
+    },
+    {
+     "name": "bg/field/disabled",
+     "type": "COLOR",
+     "key": "d3f5d14c2bba1b90e501e1186d2a9fa0ee371c4d",
+     "hidden": true,
+     "values": {
+      "light": {
+       "alias": "color/neutral/100"
+      },
+      "dark": {
+       "alias": "VariableID:4b44276221899846fe585f66e54d844ca329b5ce/89730:12"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/success",
+     "type": "COLOR",
+     "key": "5a894e46646e7f30feb1dcd4991486d1768142c3",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/green/800"
+      },
+      "dark": {
+       "alias": "color/green/800"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/danger",
+     "type": "COLOR",
+     "key": "2e95ae3b7ae07b1e5beeed6a5560e021ebef0dbc",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/700"
+      },
+      "dark": {
+       "alias": "color/red/700"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/warning",
+     "type": "COLOR",
+     "key": "ceab95c1f13e536de785e14bd8d7bf065f180af6",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/yellow/700"
+      },
+      "dark": {
+       "alias": "color/yellow/700"
+      }
+     }
+    },
+    {
+     "name": "content/warning",
+     "type": "COLOR",
+     "key": "89d03f66372c5f0e48d7d8377b3deae2de38ddd5",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/yellow/700"
+      },
+      "dark": {
+       "alias": "color/yellow/700"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/hover",
+     "type": "COLOR",
+     "key": "ec622cb9bd51f01bb58b174a54874aa7f5dec80e",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/100"
+      },
+      "dark": {
+       "alias": "color/neutral/700"
+      }
+     }
+    },
+    {
+     "name": "border/field/default",
+     "type": "COLOR",
+     "key": "61de112b462aef6b1cc49b1d907407a779b14f4b",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/700"
+      },
+      "dark": {
+       "alias": "color/neutral/300"
+      }
+     }
+    },
+    {
+     "name": "content/danger",
+     "type": "COLOR",
+     "key": "167d759cd01d889bf4bf0f5e9e4aa47545671dc7",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/700"
+      },
+      "dark": {
+       "alias": "color/red/400"
+      }
+     }
+    },
+    {
+     "name": "border/danger",
+     "type": "COLOR",
+     "key": "ae24b790eae1dc4cbbc15f783809ac10f7d0668d",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/700"
+      },
+      "dark": "#ffffff"
+     }
+    },
+    {
+     "name": "content/field/placeholder",
+     "type": "COLOR",
+     "key": "a52299911c280500577b94415151c4a2ad37c939",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/600"
+      },
+      "dark": {
+       "alias": "color/neutral/300"
+      }
+     }
+    },
+    {
+     "name": "border/field/subtle",
+     "type": "COLOR",
+     "key": "f0a2caf7cc2d083642d0382c83c96a5a8c6f3a4f",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/400"
+      },
+      "dark": "#ffffff"
+     }
+    },
+    {
+     "name": "border/field/disabled",
+     "type": "COLOR",
+     "key": "16d0448fd9aa774f397d87c94af9e5a9a4bc9a89",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/200"
+      },
+      "dark": "#ffffff"
+     }
+    },
+    {
+     "name": "border/field/danger",
+     "type": "COLOR",
+     "key": "7e9f424103ba01cb477c4a5bcda60dd6474d00ce",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "border/danger"
+      },
+      "dark": "#ffffff"
+     }
+    },
+    {
+     "name": "content/success",
+     "type": "COLOR",
+     "key": "e54baeb32c02541d9b6835fe52b286a12ce3f8f6",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/green/800"
+      },
+      "dark": {
+       "alias": "color/green/400"
+      }
+     }
+    },
+    {
+     "name": "border/success",
+     "type": "COLOR",
+     "key": "c278dbacdf1b88a42968c7283979f05633d0bffa",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/green/800"
+      },
+      "dark": "#ffffff"
+     }
+    },
+    {
+     "name": "bg/surface/success-subtle",
+     "type": "COLOR",
+     "key": "c2eae77fcf0d916158cab91062b391f5163afc12",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/green/100"
+      },
+      "dark": {
+       "alias": "color/green/100"
+      }
+     }
+    },
+    {
+     "name": "content/info",
+     "type": "COLOR",
+     "key": "8201bc441707720370fc6b7f2f63d3cdce27a374",
+     "hidden": false,
+     "values": {
+      "light": "#095f87",
+      "dark": {
+       "alias": "color/blue/400"
+      }
+     }
+    },
+    {
+     "name": "border/info",
+     "type": "COLOR",
+     "key": "98b575a3ccf679d78cb0388c1c4f7f8e724ccd2e",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/blue/600"
+      },
+      "dark": "#ffffff"
+     }
+    },
+    {
+     "name": "bg/surface/info-subtle",
+     "type": "COLOR",
+     "key": "e39fd8a1e88de2a22ebdf1c48c6df6b9b75cb58b",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/blue/100"
+      },
+      "dark": {
+       "alias": "color/blue/100"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/warning-subtle",
+     "type": "COLOR",
+     "key": "749a85f52c6668d60cc0de912e37f2606bfddca7",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/100"
+      },
+      "dark": {
+       "alias": "color/orange/100"
+      }
+     }
+    },
+    {
+     "name": "border/warning",
+     "type": "COLOR",
+     "key": "5a5a4b38cc07b3e2dfb5b3d115e8466505bae20f",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/yellow/700"
+      },
+      "dark": "#ffffff"
+     }
+    },
+    {
+     "name": "border/section/default",
+     "type": "COLOR",
+     "key": "4d6587694c73109382eed92eb848e4c233e2694f",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/200"
+      },
+      "dark": {
+       "alias": "color/neutral/600"
+      }
+     }
+    },
+    {
+     "name": "border/table/head",
+     "type": "COLOR",
+     "key": "021ea486a101dbdd5e0448be57f8d02cdaa3c580",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/400"
+      },
+      "dark": {
+       "alias": "color/white"
+      }
+     }
+    },
+    {
+     "name": "content/action/disabled",
+     "type": "COLOR",
+     "key": "179805db58bb75fb853eb41861d3db684ad4ff87",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/400"
+      },
+      "dark": {
+       "alias": "color/neutral/600"
+      }
+     }
+    },
+    {
+     "name": "border/card/default",
+     "type": "COLOR",
+     "key": "e5afa600e32aa27dd8eb18352e1a8b99721d4b87",
+     "hidden": false,
+     "description": "Subtle border for cards and containers",
+     "values": {
+      "light": {
+       "alias": "color/neutral/300"
+      },
+      "dark": {
+       "alias": "color/neutral/700"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/subtle",
+     "type": "COLOR",
+     "key": "51f2f6874326d232e03ea343e175d7eb4cb152bf",
+     "hidden": false,
+     "description": "Subtle neutral surface for sub-sections and grouped content",
+     "values": {
+      "light": {
+       "alias": "color/neutral/50"
+      },
+      "dark": {
+       "alias": "color/neutral/50"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/info",
+     "type": "COLOR",
+     "key": "6f9a89056254d795a3c739f5d49fa357b3063e88",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/blue/200"
+      },
+      "dark": {
+       "alias": "color/blue/700"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/number",
+     "type": "COLOR",
+     "key": "6feb749a09ee627fba153915f1ef96813ec8aca4",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/brown/500"
+      },
+      "dark": {
+       "alias": "color/brown/700"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/danger-subtle",
+     "type": "COLOR",
+     "key": "4064d32a9a871aab846334472f67c7011ac9545e",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/200"
+      },
+      "dark": {
+       "alias": "color/red/800"
+      }
+     }
+    },
+    {
+     "name": "border/focus",
+     "type": "COLOR",
+     "key": "c629847170c0a0558a1e98ac11c16ef9250dc283",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/500"
+      },
+      "dark": {
+       "alias": "color/orange/500"
+      }
+     }
+    },
+    {
+     "name": "bg/action/brand-primary-hover",
+     "type": "COLOR",
+     "key": "a4468b663ef9e6fe8a22ed173cf148834466e529",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/800"
+      },
+      "dark": {
+       "alias": "color/orange/800"
+      }
+     }
+    },
+    {
+     "name": "bg/action/brand-primary-active",
+     "type": "COLOR",
+     "key": "33bd27f7937434b37ce64dfa6ea191190eded118",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/900"
+      },
+      "dark": {
+       "alias": "color/orange/900"
+      }
+     }
+    },
+    {
+     "name": "bg/action/brand-secondary-hover",
+     "type": "COLOR",
+     "key": "312a67add0846951da4499e7b4685acfcf120847",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/100"
+      },
+      "dark": {
+       "alias": "color/red/100"
+      }
+     }
+    },
+    {
+     "name": "bg/action/brand-secondary-active",
+     "type": "COLOR",
+     "key": "5ae8983dcbc8a2e564dd184065385245d6cf5d4d",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/200"
+      },
+      "dark": {
+       "alias": "color/neutral/200"
+      }
+     }
+    },
+    {
+     "name": "bg/action/primary-hover",
+     "type": "COLOR",
+     "key": "00789464d53365e1f86cf3f9f1bf5d165ddbec38",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/900"
+      },
+      "dark": {
+       "alias": "color/neutral/100"
+      }
+     }
+    },
+    {
+     "name": "bg/action/primary-active",
+     "type": "COLOR",
+     "key": "46b05da6cd349d4f9adfd062dfe6a316c54382b0",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/black"
+      },
+      "dark": {
+       "alias": "color/white"
+      }
+     }
+    },
+    {
+     "name": "bg/action/secondary-hover",
+     "type": "COLOR",
+     "key": "7b05e9ec28b4b4851cde851a2bd4644a97cdc332",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/50"
+      },
+      "dark": {
+       "alias": "color/neutral/700"
+      }
+     }
+    },
+    {
+     "name": "bg/action/secondary-active",
+     "type": "COLOR",
+     "key": "087ba4ac0f0e5fc341aab56ba17ea4c66b5843b6",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/200"
+      },
+      "dark": {
+       "alias": "color/neutral/600"
+      }
+     }
+    },
+    {
+     "name": "bg/action/destructive",
+     "type": "COLOR",
+     "key": "e4f442ea0a4e410f72d8f03ed5176b2b73d97890",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/300"
+      },
+      "dark": {
+       "alias": "color/red/300"
+      }
+     }
+    },
+    {
+     "name": "bg/action/destructive-hover",
+     "type": "COLOR",
+     "key": "0055f258c2e844a78d8799ebf84474d7d05cc28a",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/500"
+      },
+      "dark": {
+       "alias": "color/red/500"
+      }
+     }
+    },
+    {
+     "name": "bg/action/destructive-active",
+     "type": "COLOR",
+     "key": "eab98ba35c9582c1a026de999f5d1ac62507c31d",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/700"
+      },
+      "dark": {
+       "alias": "color/red/700"
+      }
+     }
+    },
+    {
+     "name": "border/action/destructive",
+     "type": "COLOR",
+     "key": "76bb0182bfb1b9061ae5e964bcdc13446dd77b3f",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/700"
+      },
+      "dark": {
+       "alias": "color/red/700"
+      }
+     }
+    },
+    {
+     "name": "content/action/destructive",
+     "type": "COLOR",
+     "key": "b63b62d8711be51f152656a533fcc3abcb1c4b4c",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/800"
+      },
+      "dark": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "content/action/destructive-hover",
+     "type": "COLOR",
+     "key": "ad4c3c10a5aa7af1dcb1d17db480929c2c347942",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/900"
+      },
+      "dark": {
+       "alias": "color/neutral/900"
+      }
+     }
+    },
+    {
+     "name": "content/action/ghost-hover",
+     "type": "COLOR",
+     "key": "e34d2ba18e24c47498b5e36fb97d300907c63bcc",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/900"
+      },
+      "dark": {
+       "alias": "color/neutral/900"
+      }
+     }
+    },
+    {
+     "name": "content/action/ghost-active",
+     "type": "COLOR",
+     "key": "82d52d18319e318518421642709807734b5b2192",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/black"
+      },
+      "dark": {
+       "alias": "color/black"
+      }
+     }
+    },
+    {
+     "name": "border/action/disabled",
+     "type": "COLOR",
+     "key": "c1b17090f1bf3ecb2189388930aae823958f0431",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/50"
+      },
+      "dark": {
+       "alias": "color/neutral/50"
+      }
+     }
+    },
+    {
+     "name": "bg/avatar/white",
+     "type": "COLOR",
+     "key": "45ab5ff5e21b63e70c630066585b0f334c00652f",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/white"
+      },
+      "dark": {
+       "alias": "color/black"
+      }
+     }
+    },
+    {
+     "name": "bg/field/Color",
+     "type": "COLOR",
+     "key": "c9fcc0150b954564bb1296b63e8e534bbc61aaeb",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/200"
+      },
+      "dark": {
+       "alias": "color/neutral/500"
+      }
+     }
+    },
+    {
+     "name": "content/disabled",
+     "type": "COLOR",
+     "key": "7f74d50cfcca7d8d8dd188db46cd6dc237f6ccd6",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/400"
+      },
+      "dark": {
+       "alias": "color/neutral/600"
+      }
+     }
+    },
+    {
+     "name": "border/action/brand-primary-hover",
+     "type": "COLOR",
+     "key": "bb0a770b97f57254605940a692adf29255989994",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/800"
+      },
+      "dark": {
+       "alias": "color/orange/800"
+      }
+     }
+    },
+    {
+     "name": "border/action/brand-secondary-hover",
+     "type": "COLOR",
+     "key": "27c362baae475627503257b92395f2123c6a7c29",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/800"
+      },
+      "dark": {
+       "alias": "color/orange/800"
+      }
+     }
+    },
+    {
+     "name": "border/action/brand-primary-active",
+     "type": "COLOR",
+     "key": "a2ffe1a354415002ffdb2177ad6c12ae95252f52",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/900"
+      },
+      "dark": {
+       "alias": "color/orange/900"
+      }
+     }
+    },
+    {
+     "name": "border/action/brand-secondary-active",
+     "type": "COLOR",
+     "key": "e29dcf8862e174b07bd288b52161b2fa30167339",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/900"
+      },
+      "dark": {
+       "alias": "color/orange/900"
+      }
+     }
+    },
+    {
+     "name": "bg/action/disabled",
+     "type": "COLOR",
+     "key": "8eeb92786ba040944f2dda63f67645d8f1dec2df",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/100"
+      },
+      "dark": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "content/action/ghost",
+     "type": "COLOR",
+     "key": "97234be582cb559435a206a792434f657d916590",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/800"
+      },
+      "dark": {
+       "alias": "color/white"
+      }
+     }
+    },
+    {
+     "name": "content/action/destructive-active",
+     "type": "COLOR",
+     "key": "28aafcf0ec1b879a60b69a0ac5a0301e6aee89af",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/white"
+      },
+      "dark": {
+       "alias": "color/white"
+      }
+     }
+    },
+    {
+     "name": "border/chip/default",
+     "type": "COLOR",
+     "key": "0379577e23a11c3958111f8fa4d44a181a2df2de",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/400"
+      },
+      "dark": "#ffffff"
+     }
+    },
+    {
+     "name": "bg/chip/gray/rest",
+     "type": "COLOR",
+     "key": "d9f0a2d504cfa5ecf72f8c529ad1031e9777c95b",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/100"
+      },
+      "dark": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "bg/chip/gray/hover",
+     "type": "COLOR",
+     "key": "0c758299fed045a631438c8714bafb54b4981569",
+     "hidden": false,
+     "values": {
+      "light": "#e7e6e4",
+      "dark": {
+       "alias": "color/neutral/700"
+      }
+     }
+    },
+    {
+     "name": "bg/chip/active",
+     "type": "COLOR",
+     "key": "1c5273969330beb2bce15d3345e9e33eaf3d6688",
+     "hidden": false,
+     "values": {
+      "light": "#cecdca",
+      "dark": {
+       "alias": "color/neutral/600"
+      }
+     }
+    },
+    {
+     "name": "bg/chip/warm-white/rest",
+     "type": "COLOR",
+     "key": "872e2d16851db1da31ccfdde96aff29677af9e5d",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/brown/300"
+      },
+      "dark": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "bg/chip/warm-white/hover",
+     "type": "COLOR",
+     "key": "3a0a7fefb8e7c1707638738b9b912442c7314d8b",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/brown/500"
+      },
+      "dark": {
+       "alias": "color/neutral/700"
+      }
+     }
+    },
+    {
+     "name": "content/error",
+     "type": "COLOR",
+     "key": "a0d999c08005d3774a8816c8412de252775bacb8",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/700"
+      },
+      "dark": {
+       "alias": "color/red/400"
+      }
+     }
+    },
+    {
+     "name": "border/error",
+     "type": "COLOR",
+     "key": "943ecd517b70a92436508e856c0c2b386d45b932",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/red/700"
+      },
+      "dark": {
+       "alias": "color/red/400"
+      }
+     }
+    },
+    {
+     "name": "bg/surface/disabled",
+     "type": "COLOR",
+     "key": "eb5776b4e83507d2ce1d82155971cc3387bc9fcf",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/100"
+      },
+      "dark": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "border/disabled",
+     "type": "COLOR",
+     "key": "29715ff54744dddccc99b7a8328adce7661b91bd",
+     "hidden": false,
+     "values": {
+      "light": "#989790",
+      "dark": {
+       "alias": "color/neutral/600"
+      }
+     }
+    },
+    {
+     "name": "border/action/primary-hover",
+     "type": "COLOR",
+     "key": "794760820253650b27b98e7bd44ef52a1a82b55e",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/900"
+      },
+      "dark": {
+       "alias": "color/neutral/100"
+      }
+     }
+    },
+    {
+     "name": "border/action/primary-active",
+     "type": "COLOR",
+     "key": "091246c5d3abdc52648a9bd637bce2166c972618",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/black"
+      },
+      "dark": {
+       "alias": "color/white"
+      }
+     }
+    },
+    {
+     "name": "content/inverted",
+     "type": "COLOR",
+     "key": "96701433afc3b8afab3ec671504f589e594b885a",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/white"
+      },
+      "dark": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "bg/avatar/skyblue",
+     "type": "COLOR",
+     "key": "2da2133019f85fd5c68cf347758a1b00d03fd620",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/blue/200"
+      },
+      "dark": {
+       "alias": "color/blue/200"
+      }
+     }
+    },
+    {
+     "name": "bg/avatar/orange",
+     "type": "COLOR",
+     "key": "bec425de4efd44ccf0895e27e0a309cc899c8436",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/300"
+      },
+      "dark": {
+       "alias": "color/orange/300"
+      }
+     }
+    },
+    {
+     "name": "bg/avatar/haze",
+     "type": "COLOR",
+     "key": "3542b98c6b7e7da297ad4d6e14bdbd8e8475cf13",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/200"
+      },
+      "dark": {
+       "alias": "color/orange/200"
+      }
+     }
+    },
+    {
+     "name": "bg/avatar/skyblue-dark",
+     "type": "COLOR",
+     "key": "304ddb6a07de9a7ac6d1ef945a5ba9bec98b23fc",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/blue/325"
+      },
+      "dark": {
+       "alias": "color/blue/325"
+      }
+     }
+    },
+    {
+     "name": "bg/avatar/neutral",
+     "type": "COLOR",
+     "key": "85de340c78e0791856027b5bf9ec11c8617e8744",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/300"
+      },
+      "dark": {
+       "alias": "color/neutral/300"
+      }
+     }
+    },
+    {
+     "name": "bg/avatar/bright-blue",
+     "type": "COLOR",
+     "key": "353628f65e7316b38cacfe733014f52db016d2f0",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/teal/500"
+      },
+      "dark": {
+       "alias": "color/teal/500"
+      }
+     }
+    },
+    {
+     "name": "bg/avatar/warmwhite-dark",
+     "type": "COLOR",
+     "key": "bf8686c672ae210463af224dab596194aa2aaa78",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/brown/500"
+      },
+      "dark": {
+       "alias": "color/brown/500"
+      }
+     }
+    },
+    {
+     "name": "bg/avatar/warmwhite",
+     "type": "COLOR",
+     "key": "7615bd52295add0695e902acb37b533588e35069",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/brown/300"
+      },
+      "dark": {
+       "alias": "color/brown/300"
+      }
+     }
+    },
+    {
+     "name": "bg/avatar/base",
+     "type": "COLOR",
+     "key": "673dd0c9a627e350e3706bbdb04d049dd788d194",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/white"
+      },
+      "dark": {
+       "alias": "color/black"
+      }
+     }
+    },
+    {
+     "name": "border/divider",
+     "type": "COLOR",
+     "key": "5563bff7e624e80a4cac2e61e54d58d2164dd6ff",
+     "hidden": false,
+     "description": "Subtle border for dividers",
+     "values": {
+      "light": {
+       "alias": "color/neutral/300"
+      },
+      "dark": {
+       "alias": "color/neutral/300"
+      }
+     }
+    },
+    {
+     "name": "border/divider-light",
+     "type": "COLOR",
+     "key": "29a93a146c46c9a3619f99cffbd10628b600f871",
+     "hidden": false,
+     "description": "Lighter divider border, for the light prop / dark backgrounds",
+     "values": {
+      "light": {
+       "alias": "color/neutral/200"
+      },
+      "dark": {
+       "alias": "color/neutral/200"
+      }
+     }
+    },
+    {
+     "name": "bg/action/ghost-hover",
+     "type": "COLOR",
+     "key": "8f1deabe7c381cc0e4709400686b1df8e06151ea",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/100"
+      },
+      "dark": {
+       "alias": "color/orange/100"
+      }
+     }
+    },
+    {
+     "name": "bg/action/ghost-active",
+     "type": "COLOR",
+     "key": "f98f84fd2b9c14707487c90277a2df0ba5ba8995",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/brown/500"
+      },
+      "dark": {
+       "alias": "color/brown/500"
+      }
+     }
+    },
+    {
+     "name": "content/field/default",
+     "type": "COLOR",
+     "key": "adc7c62fb9358b605c0513a6ce47ebc2e14f3511",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/700"
+      },
+      "dark": {
+       "alias": "color/neutral/200"
+      }
+     }
+    },
+    {
+     "name": "content/field/disabled",
+     "type": "COLOR",
+     "key": "0c15f0cec5ac9dcd786ce31891c33cbdd0a8a506",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/600"
+      },
+      "dark": {
+       "alias": "color/neutral/600"
+      }
+     }
+    },
+    {
+     "name": "border/accordion",
+     "type": "COLOR",
+     "key": "f7a6c5d599d587535f218abdf4d9851e4f87b6cb",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/600"
+      },
+      "dark": {
+       "alias": "color/neutral/600"
+      }
+     }
+    },
+    {
+     "name": "content/icon/on-white",
+     "type": "COLOR",
+     "key": "cc85422199e36da1075682652988fd4ec7f99977",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/700"
+      },
+      "dark": {
+       "alias": "color/neutral/700"
+      }
+     }
+    },
+    {
+     "name": "content/icon/on-warmwhite",
+     "type": "COLOR",
+     "key": "ea76f5df74778f62ede2034cc09b9fec22d5dd0b",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/brown/800"
+      },
+      "dark": {
+       "alias": "color/brown/800"
+      }
+     }
+    },
+    {
+     "name": "content/icon/on-warmwhite-dark",
+     "type": "COLOR",
+     "key": "df871f80a738890dc8e9b800cf617f5921c821d3",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/500"
+      },
+      "dark": {
+       "alias": "color/brown/800"
+      }
+     }
+    },
+    {
+     "name": "content/icon/on-skyblue",
+     "type": "COLOR",
+     "key": "dbafa417ad0c89d49cafd3dbe500532348d0a2b7",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/blue/600"
+      },
+      "dark": {
+       "alias": "color/blue/600"
+      }
+     }
+    },
+    {
+     "name": "content/icon/on-neutral",
+     "type": "COLOR",
+     "key": "11aedc8898766892ea570eeb6326b04f5f9fa9f9",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/700"
+      },
+      "dark": {
+       "alias": "color/neutral/700"
+      }
+     }
+    },
+    {
+     "name": "content/icon/on-orange",
+     "type": "COLOR",
+     "key": "8ad1ed13cc5a219d2edc96e9e5701ccedb3c0518",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/800"
+      },
+      "dark": {
+       "alias": "color/orange/800"
+      }
+     }
+    },
+    {
+     "name": "content/icon/on-haze",
+     "type": "COLOR",
+     "key": "0e2375adc6d5213e56e6fc3ed5eb1373230b7220",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/800"
+      },
+      "dark": {
+       "alias": "color/orange/800"
+      }
+     }
+    },
+    {
+     "name": "content/icon/on-skyblue-dark",
+     "type": "COLOR",
+     "key": "3543218fc8d0507f975ef6b4800c7e9a1003d24c",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/blue/600"
+      },
+      "dark": {
+       "alias": "color/blue/600"
+      }
+     }
+    },
+    {
+     "name": "content/icon/on-bright-blue",
+     "type": "COLOR",
+     "key": "dd996a345237a25450f748376386a536d23563fe",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/blue/700"
+      },
+      "dark": {
+       "alias": "color/blue/700"
+      }
+     }
+    },
+    {
+     "name": "content/icon/default",
+     "type": "COLOR",
+     "key": "963e67618c125124aceb7efbc6746a69d248c53c",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/800"
+      },
+      "dark": {
+       "alias": "color/neutral/100"
+      }
+     }
+    },
+    {
+     "name": "bg/table/head",
+     "type": "COLOR",
+     "key": "1ad4baa333c148729f83fa632a9c57146cce9bb3",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/brown/800"
+      },
+      "dark": {
+       "alias": "color/brown/800"
+      }
+     }
+    },
+    {
+     "name": "bg/table/row-striped",
+     "type": "COLOR",
+     "key": "bc7cfd11335e1d193716a4a6fde4fecaa4b3b3fd",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/50"
+      },
+      "dark": {
+       "alias": "color/neutral/50"
+      }
+     }
+    },
+    {
+     "name": "bg/table/row-group",
+     "type": "COLOR",
+     "key": "9a8b3d378f8dc30bec438367882ad67922a5576a",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/blue/100"
+      },
+      "dark": {
+       "alias": "color/blue/100"
+      }
+     }
+    },
+    {
+     "name": "bg/table/highlight",
+     "type": "COLOR",
+     "key": "c3b776dfc4b073067c9993555529e064a9056af7",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/yellow/100"
+      },
+      "dark": {
+       "alias": "color/yellow/100"
+      }
+     }
+    },
+    {
+     "name": "bg/table/row-hover",
+     "type": "COLOR",
+     "key": "09c5420385e3c901786829f51e9bb4fbea2f76ee",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/100"
+      },
+      "dark": {
+       "alias": "color/orange/100"
+      }
+     }
+    },
+    {
+     "name": "bg/table/row-active",
+     "type": "COLOR",
+     "key": "51251e86738876f50eaaa05333da40039a44bbba",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/brown/500"
+      },
+      "dark": {
+       "alias": "color/brown/500"
+      }
+     }
+    },
+    {
+     "name": "bg/nav-hover",
+     "type": "COLOR",
+     "key": "b06645db5105ca272b7d066d47c19a173aa6d6cd",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/100"
+      },
+      "dark": {
+       "alias": "color/orange/100"
+      }
+     }
+    },
+    {
+     "name": "bg/nav-selected",
+     "type": "COLOR",
+     "key": "7d75f87a088e230df72d8ff1af8a2ad09082c205",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/brown/500"
+      },
+      "dark": {
+       "alias": "color/brown/500"
+      }
+     }
+    },
+    {
+     "name": "bg/nav-selected-hover",
+     "type": "COLOR",
+     "key": "3685a7a7a06a5af4bffe5861f8b8060747a242f4",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/orange/100"
+      },
+      "dark": {
+       "alias": "color/orange/100"
+      }
+     }
+    },
+    {
+     "name": "bg/table/row-default",
+     "type": "COLOR",
+     "key": "90067cd0bab695940724689cd4f6794c55113390",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/white"
+      },
+      "dark": {
+       "alias": "color/white"
+      }
+     }
+    },
+    {
+     "name": "border/table/row",
+     "type": "COLOR",
+     "key": "4ff642b6d456a8ffe84f5092f84a3b30375d6ffe",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/300"
+      },
+      "dark": {
+       "alias": "color/neutral/200"
+      }
+     }
+    },
+    {
+     "name": "content/field/hover",
+     "type": "COLOR",
+     "key": "2a5ad92e71356dfc708f85d0d333a1d6be612d50",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/800"
+      },
+      "dark": {
+       "alias": "color/neutral/100"
+      }
+     }
+    },
+    {
+     "name": "content/field/selected",
+     "type": "COLOR",
+     "key": "74f70d973a2fb24781e9e335eff7c16324302a12",
+     "hidden": false,
+     "values": {
+      "light": {
+       "alias": "color/neutral/900"
+      },
+      "dark": {
+       "alias": "color/neutral/50"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "components",
+   "key": "1d3fd61dedba012b49941f3211cac6e8e50fe2ca",
+   "modes": [
+    "default"
+   ],
+   "defaultMode": "default",
+   "variables": [
+    {
+     "name": "button/border-radius",
+     "type": "FLOAT",
+     "key": "0dc7b7955b2e96f594c806f5f95bc0253ab979a5",
+     "hidden": false,
+     "description": "Corner radius for local Button definition roots: 100 via semantic border-radius/full. Applies to text and icon-only Buttons; preserves the existing alias.",
+     "values": {
+      "default": {
+       "alias": "border-radius/full"
+      }
+     }
+    },
+    {
+     "name": "table/cell-padding/xs",
+     "type": "FLOAT",
+     "key": "f381e9ad7da7a37d56a18c7b4c20f79705371343",
+     "hidden": false,
+     "description": "Padding on individual sides of local table cell definition roots already equal to 4. Applies only to matching root padding; preserves zero and unmatched geometry.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "table/cell-padding/sm",
+     "type": "FLOAT",
+     "key": "ecb0d76cb991dd2fce27aa112c99fd4915dfae89",
+     "hidden": false,
+     "description": "Padding on individual sides of local table header/cell definition roots already equal to 8. Preserves progress/action zero horizontal padding and older-family differences.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "table/cell-padding/md",
+     "type": "FLOAT",
+     "key": "5c316e33af07920df62eae22083a86c142282dfb",
+     "hidden": false,
+     "description": "Padding on individual sides of local table header/cell definition roots already equal to 12. Used for matching block padding; does not set heights or sizing modes.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "table/cell-padding/lg",
+     "type": "FLOAT",
+     "key": "c03b1b2e624b090ae631d9525e23724d547a0b6a",
+     "hidden": false,
+     "description": "Padding on individual sides of local table cell definition roots already equal to 16, including matching older text/link cells. Excludes unmatched padding of 15 or 11.",
+     "values": {
+      "default": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "table/cell-gap/default",
+     "type": "FLOAT",
+     "key": "3d967ae9a0c9bfa43198131943166dfbd0b142a1",
+     "hidden": false,
+     "description": "Root content gap already equal to 4 in newer Table Cell, Action Cell, and Percentage definitions. Excludes headers, older cell gaps, nested content, rows, and columns.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "button/padding-inline/small",
+     "type": "FLOAT",
+     "key": "4b331e702104a40ce873fb0f6f05d86feda21573",
+     "hidden": false,
+     "description": "Left and right padding for Small Text Button variants. Preserves existing geometry; excludes icon-only Buttons.",
+     "values": {
+      "default": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "button/padding-block/small",
+     "type": "FLOAT",
+     "key": "a74f4c10f0ae7bd817298bb81abe6f34fb44a752",
+     "hidden": false,
+     "description": "Top and bottom padding for Small Text Button variants. Does not set height or change HUG sizing.",
+     "values": {
+      "default": {
+       "alias": "spacing/037"
+      }
+     }
+    },
+    {
+     "name": "button/icon-padding/small",
+     "type": "FLOAT",
+     "key": "992027c29429de57b36cb4aed3017bb80ceca0d2",
+     "hidden": false,
+     "description": "Equal padding on all four sides of Small icon-only Button variants. Preserves icon geometry, zero content gap, and HUG sizing.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "button/padding-inline/medium",
+     "type": "FLOAT",
+     "key": "af4adba54ac8b45ddcf376a2f60acb60f457ca8c",
+     "hidden": false,
+     "description": "Left and right padding for Medium Text Button variants. Preserves existing geometry; excludes icon-only Buttons.",
+     "values": {
+      "default": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "button/padding-block/medium",
+     "type": "FLOAT",
+     "key": "87ac13dd7fbada71e225209800f9f89fb957675e",
+     "hidden": false,
+     "description": "Top and bottom padding for Medium Text Button variants. Does not set height or change HUG sizing.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "button/icon-padding/medium",
+     "type": "FLOAT",
+     "key": "fa612c0a32050f8bda4ad642510aca404a8c74ad",
+     "hidden": false,
+     "description": "Equal padding on all four sides of Medium icon-only Button variants. Preserves icon geometry, zero content gap, and HUG sizing.",
+     "values": {
+      "default": {
+       "alias": "spacing/062"
+      }
+     }
+    },
+    {
+     "name": "button/padding-inline/large",
+     "type": "FLOAT",
+     "key": "16033c1ffeea7e77015656a88fb7c11df51c119e",
+     "hidden": false,
+     "description": "Left and right padding for Large Text Button variants. Preserves existing geometry; excludes icon-only Buttons.",
+     "values": {
+      "default": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "button/padding-block/large",
+     "type": "FLOAT",
+     "key": "38ccf97159ba302b9ea11812ccb599fed69e22b0",
+     "hidden": false,
+     "description": "Top and bottom padding for Large Text Button variants. Does not set height or change HUG sizing.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "button/icon-padding/large",
+     "type": "FLOAT",
+     "key": "4b5169d83559277c78bf2eeaf128ead382f74eb2",
+     "hidden": false,
+     "description": "Equal padding on all four sides of Large icon-only Button variants. Preserves icon geometry, zero content gap, and HUG sizing.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "button/padding-inline/xl",
+     "type": "FLOAT",
+     "key": "607754f028646c2149101eb943120cec835f0bcf",
+     "hidden": false,
+     "description": "Left and right padding for XL Text Button variants. Preserves existing geometry; excludes icon-only Buttons.",
+     "values": {
+      "default": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "button/padding-block/xl",
+     "type": "FLOAT",
+     "key": "1584d045f7bccca9e1d0148f9de1b6ba5e22331d",
+     "hidden": false,
+     "description": "Top and bottom padding for XL Text Button variants. Does not set height or change HUG sizing.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "button/icon-padding/xl",
+     "type": "FLOAT",
+     "key": "d22bec352f07c748a57ee613227b92a3a58f2e84",
+     "hidden": false,
+     "description": "Equal padding on all four sides of XL icon-only Button variants. Preserves icon geometry, zero content gap, and HUG sizing.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "button/content-gap",
+     "type": "FLOAT",
+     "key": "da33ba0dafc2d9932cdcf593fda24743ec60bd87",
+     "hidden": false,
+     "description": "Spacing between content items in Text Button definition roots. Excludes icon-only Buttons, whose gap remains zero.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "button/height/xl-text",
+     "type": "FLOAT",
+     "key": "156aa95462e92fe5adb187d298d3b775023cbe90",
+     "hidden": false,
+     "description": "Height of fixed-height XL Text Button definition roots only. Excludes XL icon-only Buttons and all HUG-sized Buttons.",
+     "values": {
+      "default": {
+       "alias": "sizing/350"
+      }
+     }
+    },
+    {
+     "name": "field/padding-inline",
+     "type": "FLOAT",
+     "key": "339fe888d14a97c976234611337f510eb7db3ae8",
+     "hidden": false,
+     "description": "Inline padding on owned field input/control rows where each side is already 12. Excludes read-only zero padding and preserves asymmetric opposite sides.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "field/padding-block",
+     "type": "FLOAT",
+     "key": "6501d12ab5e75e0b6e18000e4572b18592ee6cc7",
+     "hidden": false,
+     "description": "Block padding on owned input content where top or bottom is already 8. Preserves zero, 16, and 18.5 padding and HUG sizing; not message or icon-button padding.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "field/header-gap",
+     "type": "FLOAT",
+     "key": "f8acc23d57d12eaa692a4cb5ad94623d6b3811aa",
+     "hidden": false,
+     "description": "Gap on a local label/header-and-control wrapper already spaced by 4. Excludes message-only or menu wrappers and inline label gaps of 8 or 12.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "field/border-radius",
+     "type": "FLOAT",
+     "key": "8c397efaf3749d72192d6d3b96e07815f1cddcca",
+     "hidden": false,
+     "description": "Individual corners already rounded to 4 on actual field control shells. Preserves square datepicker seams; excludes messages, cursors, and generic content.",
+     "values": {
+      "default": {
+       "alias": "border-radius/xs"
+      }
+     }
+    },
+    {
+     "name": "field/border-width",
+     "type": "FLOAT",
+     "key": "fb80fc8533670170f529ad2d6a3a8dfb47f79880",
+     "hidden": false,
+     "description": "Existing uniform one-pixel visible borders of actual field control shells. Excludes borderless shells and preserves active/focus widths of 2 or 3.",
+     "values": {
+      "default": {
+       "alias": "border-width/xs"
+      }
+     }
+    },
+    {
+     "name": "field/control-height",
+     "type": "FLOAT",
+     "key": "76375c274480632f19d8d911f8d1dc9dd52e713c",
+     "hidden": false,
+     "description": "Height of identified actual field controls already fixed at 40. Excludes all HUG wrappers, read-only content, textarea height 96, and formatting/text-only rows.",
+     "values": {
+      "default": {
+       "alias": "sizing/250"
+      }
+     }
+    },
+    {
+     "name": "table/header-gap",
+     "type": "FLOAT",
+     "key": "f206bec0b89a28c86699ffaede146f5f31701e3c",
+     "hidden": false,
+     "description": "Root content gap of newer Table header definitions already spaced by 8. Excludes older Table cell Header/Hover variants, nested header content, and row/column spacing.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "text-input/shell-gap",
+     "type": "FLOAT",
+     "key": "5736bdb124585928a037accfeffb3bb34f88e637",
+     "hidden": false,
+     "description": "Spacing contract for text-input/shell-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/062"
+      }
+     }
+    },
+    {
+     "name": "text-input/input-text-gap",
+     "type": "FLOAT",
+     "key": "548c0b83b138c16af3fe445803ddb6d44409bb4f",
+     "hidden": false,
+     "description": "Spacing contract for text-input/input-text-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/012"
+      }
+     }
+    },
+    {
+     "name": "text-input/inline-label-gap",
+     "type": "FLOAT",
+     "key": "e28f54dcad414ae348b94d3078d262f36e367fbd",
+     "hidden": false,
+     "description": "Spacing contract for text-input/inline-label-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "text-input/shell-padding-end",
+     "type": "FLOAT",
+     "key": "fbcce73c1eec65479f381369ec2bd6a71aa50297",
+     "hidden": false,
+     "description": "Spacing contract for text-input/shell-padding-end. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "field/message-gap",
+     "type": "FLOAT",
+     "key": "3aa281b98a738dc68686be1c569b459c9622ca62",
+     "hidden": false,
+     "description": "Spacing contract for field/message-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "field/message-stack-gap",
+     "type": "FLOAT",
+     "key": "276ea5858b5c4ae4d731b01746dcc48aa026b643",
+     "hidden": false,
+     "description": "Spacing contract for field/message-stack-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "field/input-header-gap",
+     "type": "FLOAT",
+     "key": "5fd0ad4875cdc5c3175c6c1e1466510d0f3d6c0a",
+     "hidden": false,
+     "description": "Spacing contract for field/input-header-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "field/label-help-gap",
+     "type": "FLOAT",
+     "key": "b7b8dd43f96c94288fd60a8983e015d0163ad065",
+     "hidden": false,
+     "description": "Spacing contract for field/label-help-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "field/label-required-gap",
+     "type": "FLOAT",
+     "key": "6f3cd1556e72e3d5c012fa2d1f5da01b94a62ab0",
+     "hidden": false,
+     "description": "Spacing contract for field/label-required-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "textarea/character-count-gap",
+     "type": "FLOAT",
+     "key": "42fdff147fdeed5b29add69fce8b6a814dc1ecaf",
+     "hidden": false,
+     "description": "Spacing contract for textarea/character-count-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "textarea/message-padding-end",
+     "type": "FLOAT",
+     "key": "b7c98f6afed3021507ef6b68dbefed96b8d81ddd",
+     "hidden": false,
+     "description": "Spacing contract for textarea/message-padding-end. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "textarea/message-padding-block",
+     "type": "FLOAT",
+     "key": "bd873fbb5f2def625d5e57fb699523ce3ac3c0d3",
+     "hidden": false,
+     "description": "Spacing contract for textarea/message-padding-block. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "select/shell-gap",
+     "type": "FLOAT",
+     "key": "523ca85e5e96bda96de3d8427d47b1312b9b05ee",
+     "hidden": false,
+     "description": "Spacing contract for select/shell-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "select/input-padding-block",
+     "type": "FLOAT",
+     "key": "59844e1048765733bdad279a7b88fbad0549d89a",
+     "hidden": false,
+     "description": "Spacing contract for select/input-padding-block. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": 18.5
+     }
+    },
+    {
+     "name": "select/input-text-gap",
+     "type": "FLOAT",
+     "key": "3139f34b6cedf929ae0756c3cbb8333e0808e63d",
+     "hidden": false,
+     "description": "Spacing contract for select/input-text-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/012"
+      }
+     }
+    },
+    {
+     "name": "select/dropdown-gap",
+     "type": "FLOAT",
+     "key": "032a525b57662831a2b143d5124a8726136d76c9",
+     "hidden": false,
+     "description": "Spacing contract for select/dropdown-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "select/read-only-content-gap",
+     "type": "FLOAT",
+     "key": "881cd98051c3b6815d05127ef63378dbe1609d20",
+     "hidden": false,
+     "description": "Spacing contract for select/read-only-content-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "select/read-only-label-gap",
+     "type": "FLOAT",
+     "key": "ce9724f325cc5a926882190a3b818b10f4444a3d",
+     "hidden": false,
+     "description": "Spacing contract for select/read-only-label-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "select/list-item-padding-inline",
+     "type": "FLOAT",
+     "key": "56fd3de0fa99e9cee76e86aa9df94ce5fa19862a",
+     "hidden": false,
+     "description": "Spacing contract for select/list-item-padding-inline. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "VariableID:51082:2118"
+      }
+     }
+    },
+    {
+     "name": "select/list-item-padding-block/exception",
+     "type": "FLOAT",
+     "key": "3f284e2fe7ae25b98ac81cb63a0290c1e4a51f4f",
+     "hidden": false,
+     "description": "Spacing contract for select/list-item-padding-block/exception. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": 7
+     }
+    },
+    {
+     "name": "select/list-item-gap",
+     "type": "FLOAT",
+     "key": "8c65eb7842a43dbeb79c31402fed5fc4b6e727f4",
+     "hidden": false,
+     "description": "Spacing contract for select/list-item-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "VariableID:51082:2132"
+      }
+     }
+    },
+    {
+     "name": "select/list-item-padding-block",
+     "type": "FLOAT",
+     "key": "a089fa4d4eff0f8b87146b85ffcff6e1daf8d166",
+     "hidden": false,
+     "description": "Spacing contract for select/list-item-padding-block. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "VariableID:51082:2132"
+      }
+     }
+    },
+    {
+     "name": "select/dropdown-action-padding-inline",
+     "type": "FLOAT",
+     "key": "d83e70dbf3457bf754ce1f4f83e71f3b57db2797",
+     "hidden": false,
+     "description": "Spacing contract for select/dropdown-action-padding-inline. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "select/dropdown-action-padding-block",
+     "type": "FLOAT",
+     "key": "1e1547a59ad0ef13e658f58054fda16152d034fb",
+     "hidden": false,
+     "description": "Spacing contract for select/dropdown-action-padding-block. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "select/dropdown-action-gap",
+     "type": "FLOAT",
+     "key": "63562b0a7dcf9988f5acfcce15fca45dc8a9366d",
+     "hidden": false,
+     "description": "Spacing contract for select/dropdown-action-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "autocomplete/shell-gap",
+     "type": "FLOAT",
+     "key": "c4423e8fe8090941a4f0076f0334410036647973",
+     "hidden": false,
+     "description": "Spacing contract for autocomplete/shell-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/062"
+      }
+     }
+    },
+    {
+     "name": "autocomplete/content-gap",
+     "type": "FLOAT",
+     "key": "aed9cce065e20a3c6ca9cd859d306ad508150e68",
+     "hidden": false,
+     "description": "Spacing contract for autocomplete/content-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "autocomplete/input-padding-block",
+     "type": "FLOAT",
+     "key": "49be9832bd765536bbf064537e96c80a7ccdd6c6",
+     "hidden": false,
+     "description": "Spacing contract for autocomplete/input-padding-block. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "autocomplete/input-text-gap",
+     "type": "FLOAT",
+     "key": "3374c3c267bd7c33aa9dfbc19a240c7f03b0eaf4",
+     "hidden": false,
+     "description": "Spacing contract for autocomplete/input-text-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/012"
+      }
+     }
+    },
+    {
+     "name": "autocomplete/content-padding-end",
+     "type": "FLOAT",
+     "key": "066f1f50a724e25cca48668ffbc4300738df9bc5",
+     "hidden": false,
+     "description": "Spacing contract for autocomplete/content-padding-end. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "autocomplete/input-padding-block/exception",
+     "type": "FLOAT",
+     "key": "259c8796ff72c21a841880ddbc0e4f8abdf67652",
+     "hidden": false,
+     "description": "Spacing contract for autocomplete/input-padding-block/exception. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": 18.5
+     }
+    },
+    {
+     "name": "autocomplete/shell-gap/horizontal",
+     "type": "FLOAT",
+     "key": "8afde8e829a75b0985a64dcf59782d870314536e",
+     "hidden": false,
+     "description": "Spacing contract for autocomplete/shell-gap/horizontal. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "datepicker/calendar-grid-row-padding-block",
+     "type": "FLOAT",
+     "key": "b6e466ac9363b8d09381379d7b07daee2a979ae6",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/calendar-grid-row-padding-block. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "datepicker/calendar-header-padding-block",
+     "type": "FLOAT",
+     "key": "15beb7586401e71bfe06f471498fc10aaee01e38",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/calendar-header-padding-block. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "datepicker/calendar-header-gap",
+     "type": "FLOAT",
+     "key": "3c40893a5731f724aa0b0f8943ddcf919882d0ef",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/calendar-header-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "datepicker/month-year-gap",
+     "type": "FLOAT",
+     "key": "7d0a9e1aeb38587637cacd837c1bda5bf31f4137",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/month-year-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "datepicker/calendar-padding-inline",
+     "type": "FLOAT",
+     "key": "1e7cd1e85153e692ce0328594bfdb048ecd01d00",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/calendar-padding-inline. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "datepicker/calendar-padding-bottom",
+     "type": "FLOAT",
+     "key": "70bfe0e1a29c5163c63b7a1b786fd0297bee4ab5",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/calendar-padding-bottom. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "datepicker/calendar-action-padding-block",
+     "type": "FLOAT",
+     "key": "6ff1dfc7610dbca985d327bf730dad8e97f05b49",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/calendar-action-padding-block. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "datepicker/calendar-action-gap",
+     "type": "FLOAT",
+     "key": "52d1fe45beebae7d4b557434675f3f462eb247d2",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/calendar-action-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "datepicker/field-button-padding-inline",
+     "type": "FLOAT",
+     "key": "b0b77a7f1be2c1420d5856398e68d84684b47a21",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/field-button-padding-inline. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "datepicker/field-button-padding-block",
+     "type": "FLOAT",
+     "key": "4c7776a7645d7be4a9ae15aee8bb8adb6d4185d5",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/field-button-padding-block. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "datepicker/field-content-gap",
+     "type": "FLOAT",
+     "key": "28446b633864ea9764e151852559a1c31e5dab06",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/field-content-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "datepicker/formatting-gap",
+     "type": "FLOAT",
+     "key": "ad1de5bc1fddd9c509ad01db0d6938929736cc79",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/formatting-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/012"
+      }
+     }
+    },
+    {
+     "name": "datepicker/combo-row-gap",
+     "type": "FLOAT",
+     "key": "07b34fa63479f53df2bc311e03f57f4245894f4d",
+     "hidden": false,
+     "description": "Spacing contract for datepicker/combo-row-gap. Preserve authored value and source mode behavior.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "checkbox/group-padding-inline",
+     "type": "FLOAT",
+     "key": "f07d4a0d153766eaeb5ee3d94838b63386ac70e6",
+     "hidden": false,
+     "description": "checkbox/group-padding-inline in pixels; preserves authored form-control spacing.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "checkbox/nested-child-padding-start",
+     "type": "FLOAT",
+     "key": "dbcd52397c4593c649c2d6c3a5c326392f9e990c",
+     "hidden": false,
+     "description": "checkbox/nested-child-padding-start in pixels; preserves authored form-control spacing.",
+     "values": {
+      "default": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "checkbox/control-padding-block",
+     "type": "FLOAT",
+     "key": "8f832d92d4cf6ae38aca26ae4e7ff483d4a8f378",
+     "hidden": false,
+     "description": "checkbox/control-padding-block in pixels; preserves authored form-control spacing.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "checkbox/control-gap",
+     "type": "FLOAT",
+     "key": "4f2fd8fd70ba27fa9c1bf5af2e0f819f283bf190",
+     "hidden": false,
+     "description": "checkbox/control-gap in pixels; preserves authored form-control spacing.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "checkbox/single-control-wrapper-gap",
+     "type": "FLOAT",
+     "key": "7654af4e8fbe6a1a7746a4f80591c1418e75d68a",
+     "hidden": false,
+     "description": "Single-checkbox wrapper gap in pixels; retains the authored 10 px contract, including single-child variants.",
+     "values": {
+      "default": {
+       "alias": "spacing/062"
+      }
+     }
+    },
+    {
+     "name": "radio/control-padding-block",
+     "type": "FLOAT",
+     "key": "bca876296ee728202c6643081abb6e5fc9dafc1b",
+     "hidden": false,
+     "description": "radio/control-padding-block in pixels; preserves the authored radio-control or group spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "radio/control-gap",
+     "type": "FLOAT",
+     "key": "610ec8be38f1e191f07998c51862dd77640e1e38",
+     "hidden": false,
+     "description": "radio/control-gap in pixels; preserves the authored radio-control or group spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "radio/group-padding-inline",
+     "type": "FLOAT",
+     "key": "96b8c09cf8d823e570f8eb15e071febe7136f917",
+     "hidden": false,
+     "description": "radio/group-padding-inline in pixels; preserves the authored radio-control or group spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "toggle/control-gap",
+     "type": "FLOAT",
+     "key": "d78beddeec9c7b76728f5ce62fbc8b02d5cd368d",
+     "hidden": false,
+     "description": "Toggle control-to-label gap in pixels; preserves the authored 8 px spacing across all states.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "chips/dropdown-gap",
+     "type": "FLOAT",
+     "key": "9a60dfce3f0aa3b3823235d8e1e6ebe641fd19e1",
+     "hidden": false,
+     "description": "chips/dropdown-gap in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "chips/dropdown-padding-inline",
+     "type": "FLOAT",
+     "key": "760a7ca707e8d7e2f68e85a4544b440bf05592ce",
+     "hidden": false,
+     "description": "chips/dropdown-padding-inline in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "chips/dropdown-padding-block/small",
+     "type": "FLOAT",
+     "key": "e20f56755394e2530fa77cb84bd4ee55f36ffe91",
+     "hidden": false,
+     "description": "chips/dropdown-padding-block/small in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/037"
+      }
+     }
+    },
+    {
+     "name": "chips/dropdown-content-gap",
+     "type": "FLOAT",
+     "key": "41bccd030d43190664c8e0b21df367053ff7e09b",
+     "hidden": false,
+     "description": "chips/dropdown-content-gap in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "chips/dropdown-padding-block/large",
+     "type": "FLOAT",
+     "key": "9d334997153ca118ee56118cf629af12c9c175d5",
+     "hidden": false,
+     "description": "chips/dropdown-padding-block/large in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/062"
+      }
+     }
+    },
+    {
+     "name": "chips/dropdown-padding-block/expanded-small",
+     "type": "FLOAT",
+     "key": "e922b38444cd54680a38fff98d511552d88eb12d",
+     "hidden": false,
+     "description": "Expanded small dropdown-chip block padding in pixels; retains the authored 7 px exception instead of normalizing to the 6 px small contract.",
+     "values": {
+      "default": 7
+     }
+    },
+    {
+     "name": "chips/selectable-padding-inline/small",
+     "type": "FLOAT",
+     "key": "5f3b21931555e9a2fb9365f4268cf59948a37953",
+     "hidden": false,
+     "description": "chips/selectable-padding-inline/small in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "chips/selectable-padding-block/small",
+     "type": "FLOAT",
+     "key": "30d97423ea330dcb59a25a46a86143d3cd6f4d16",
+     "hidden": false,
+     "description": "chips/selectable-padding-block/small in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/037"
+      }
+     }
+    },
+    {
+     "name": "chips/selectable-gap/small",
+     "type": "FLOAT",
+     "key": "0fa25946cc9b969e74f64a6ca8a89f93ff6df829",
+     "hidden": false,
+     "description": "chips/selectable-gap/small in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "chips/count-padding-inline",
+     "type": "FLOAT",
+     "key": "29858f9023f403dba0bd92aa5bc742a0dbfee9f0",
+     "hidden": false,
+     "description": "chips/count-padding-inline in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "chips/count-padding-block",
+     "type": "FLOAT",
+     "key": "fd579ee3aa35ce95949ffb344a327e9ae815a53b",
+     "hidden": false,
+     "description": "chips/count-padding-block in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/012"
+      }
+     }
+    },
+    {
+     "name": "chips/count-gap",
+     "type": "FLOAT",
+     "key": "2f6d3cdff68ba64e6933a877c21bfb4492dca311",
+     "hidden": false,
+     "description": "chips/count-gap in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "chips/selectable-padding-inline/large",
+     "type": "FLOAT",
+     "key": "3872085c89f4196c78f37efc27cbf14ce57cc65b",
+     "hidden": false,
+     "description": "Large selectable-chip inline padding in pixels; aliases responsive padding/md directly, preserving desktop, tablet, and mobile modes.",
+     "values": {
+      "default": {
+       "alias": "padding/md"
+      }
+     }
+    },
+    {
+     "name": "chips/selectable-padding-block/large",
+     "type": "FLOAT",
+     "key": "3effddc85ae311650f29cf0a7f74c965a1747eac",
+     "hidden": false,
+     "description": "chips/selectable-padding-block/large in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/062"
+      }
+     }
+    },
+    {
+     "name": "chips/selectable-gap/large",
+     "type": "FLOAT",
+     "key": "ea18984d5c159bd876d468ac75b025366d0481e2",
+     "hidden": false,
+     "description": "Large selectable-chip content gap in pixels; aliases responsive gap/sm directly, preserving desktop, tablet, and mobile modes.",
+     "values": {
+      "default": {
+       "alias": "gap/sm"
+      }
+     }
+    },
+    {
+     "name": "chips/selectable-padding-inline/small-selected",
+     "type": "FLOAT",
+     "key": "d8a932fce46b6e4a94961e03668642a9e750eeb0",
+     "hidden": false,
+     "description": "Small selected-chip inline padding in pixels; preserves the authored 16 px selected-state exception instead of normalizing to 12 px.",
+     "values": {
+      "default": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "chips/dismissible-padding-inline",
+     "type": "FLOAT",
+     "key": "962896f13601416cdb6779cdcab35ad3fa390841",
+     "hidden": false,
+     "description": "chips/dismissible-padding-inline in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "chips/dismissible-padding-block",
+     "type": "FLOAT",
+     "key": "7b511247d130eaa51ca9e95752b9a5065b9c0417",
+     "hidden": false,
+     "description": "chips/dismissible-padding-block in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "chips/dismissible-gap",
+     "type": "FLOAT",
+     "key": "0aec6bce2c157550ffb90953fbd1393ce286e4eb",
+     "hidden": false,
+     "description": "chips/dismissible-gap in pixels; preserves the authored chip role and size contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "segmented-control/option-padding-inline",
+     "type": "FLOAT",
+     "key": "696d5135e58fa7c0d7371f70a23c3eb95c84e92d",
+     "hidden": false,
+     "description": "segmented-control/option-padding-inline in pixels; preserves the authored segmented-control container, option, or inter-option spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "segmented-control/option-padding-block",
+     "type": "FLOAT",
+     "key": "9e54b70b97162b59565ec5bad90a93d3a7294cfa",
+     "hidden": false,
+     "description": "segmented-control/option-padding-block in pixels; preserves the authored segmented-control container, option, or inter-option spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "segmented-control/option-gap",
+     "type": "FLOAT",
+     "key": "fdc76fb773d48ca7291dc95d21d4bbde1c140b3e",
+     "hidden": false,
+     "description": "segmented-control/option-gap in pixels; preserves the authored segmented-control container, option, or inter-option spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "segmented-control/container-padding-inline",
+     "type": "FLOAT",
+     "key": "319d32b9e746b7a7d712ceb8478d2219fb9ac367",
+     "hidden": false,
+     "description": "segmented-control/container-padding-inline in pixels; preserves the authored segmented-control container, option, or inter-option spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "segmented-control/container-padding-block",
+     "type": "FLOAT",
+     "key": "5957d6ffab8949f043ae51cab18891a738227fde",
+     "hidden": false,
+     "description": "segmented-control/container-padding-block in pixels; preserves the authored segmented-control container, option, or inter-option spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "segmented-control/options-gap",
+     "type": "FLOAT",
+     "key": "009b7f0bacb277824006aa55a8a4371a7d2ca7ac",
+     "hidden": false,
+     "description": "segmented-control/options-gap in pixels; preserves the authored segmented-control container, option, or inter-option spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/012"
+      }
+     }
+    },
+    {
+     "name": "ratings/content-gap",
+     "type": "FLOAT",
+     "key": "f8412560345429b8ea8f2c69ab0b92de5f4e0943",
+     "hidden": false,
+     "description": "Rating input content-to-label gap in pixels; preserves the authored 8 px spacing across rating values and sizes.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/card/padding-inline",
+     "type": "FLOAT",
+     "key": "d1da438907661aafe59659c0b30608a9384b0ae3",
+     "hidden": false,
+     "description": "file-upload/card-padding-inline in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "file-upload/card/padding-block",
+     "type": "FLOAT",
+     "key": "87e09060ebac8daba87030bd2e9e6d2fd9719dc8",
+     "hidden": false,
+     "description": "file-upload/card-padding-block in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "file-upload/card/gap",
+     "type": "FLOAT",
+     "key": "00fb85b59e4fa08f88a21013ee69ddf3ab2e68ac",
+     "hidden": false,
+     "description": "file-upload/card-gap in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/file-status-gap",
+     "type": "FLOAT",
+     "key": "eadd30e9dbae6bde05af687f8ea8fb22fd0e5b99",
+     "hidden": false,
+     "description": "file-upload/file-status-gap in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "file-upload/uploading-gap",
+     "type": "FLOAT",
+     "key": "eb06ada8f1617fb27860e5a0a6c061ce0bf98841",
+     "hidden": false,
+     "description": "file-upload/uploading-gap in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "file-upload/action-wrapper-gap",
+     "type": "FLOAT",
+     "key": "c26fadbe6f36d61dcd5e475e5232fa7a2f796380",
+     "hidden": false,
+     "description": "file-upload/action-wrapper-gap in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/content-gap",
+     "type": "FLOAT",
+     "key": "bfcebb135a25f9b0340b9b0d44d697a4821583a3",
+     "hidden": false,
+     "description": "file-upload/content-gap in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "file-upload/progress-padding-end",
+     "type": "FLOAT",
+     "key": "68cb2b3ddb57064218b8abf9a3ce220142a2d653",
+     "hidden": false,
+     "description": "file-upload/progress-padding-end in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/progress-gap",
+     "type": "FLOAT",
+     "key": "c3f24051598c52c05b651979c9e41c625a08c53a",
+     "hidden": false,
+     "description": "file-upload/progress-gap in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/progress-track-padding-end",
+     "type": "FLOAT",
+     "key": "a8bb256e553995ec6ec1da7c9c2dbaf6ff713e38",
+     "hidden": false,
+     "description": "file-upload/progress-track-padding-end in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/progress-track-gap",
+     "type": "FLOAT",
+     "key": "93f9063c2e647ab619e0bd00026fc6f5519ea945",
+     "hidden": false,
+     "description": "file-upload/progress-track-gap in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/select-file-padding-start",
+     "type": "FLOAT",
+     "key": "40ab0cef73ba87324e3f5d3f1e70df4525624323",
+     "hidden": false,
+     "description": "file-upload/select-file-padding-start in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/select-file-padding-end",
+     "type": "FLOAT",
+     "key": "551333ec4eef3ddf78656bdca3cad77f5b1916ba",
+     "hidden": false,
+     "description": "file-upload/select-file-padding-end in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "file-upload/select-file-padding-block",
+     "type": "FLOAT",
+     "key": "e5201d3977df703ce3afd37dc1d57fbdaaa9d77b",
+     "hidden": false,
+     "description": "file-upload/select-file-padding-block in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/select-file-gap",
+     "type": "FLOAT",
+     "key": "2466d658705e004a064d39ad05dcf9aab6b2054c",
+     "hidden": false,
+     "description": "file-upload/select-file-gap in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/message-padding-end",
+     "type": "FLOAT",
+     "key": "9e1448df6ae6173d1896fc7db5d8fcaad0d853c9",
+     "hidden": false,
+     "description": "file-upload/message-padding-end in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "file-upload/message-padding-block",
+     "type": "FLOAT",
+     "key": "5792e46d4a6356ddacbab225ba4f9ee5a74fcf52",
+     "hidden": false,
+     "description": "file-upload/message-padding-block in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "file-upload/dropzone-padding-inline",
+     "type": "FLOAT",
+     "key": "30064a2f3b9fbc992495605292539fb66b2d5d91",
+     "hidden": false,
+     "description": "file-upload/dropzone-padding-inline in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "file-upload/dropzone-padding-block",
+     "type": "FLOAT",
+     "key": "598dc6b73b1d5b5e108d41618059fcf909b5e940",
+     "hidden": false,
+     "description": "file-upload/dropzone-padding-block in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "file-upload/dropzone-gap",
+     "type": "FLOAT",
+     "key": "e7a0bf72148bf251ae91d27c1a95f3241d395a05",
+     "hidden": false,
+     "description": "file-upload/dropzone-gap in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/upload-action-padding-top",
+     "type": "FLOAT",
+     "key": "3138e644129fbc851ef7dd288b16576830f4e1b4",
+     "hidden": false,
+     "description": "file-upload/upload-action-padding-top in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/upload-action-gap",
+     "type": "FLOAT",
+     "key": "a2540ee7cfc452a7d185407a968c227943423f67",
+     "hidden": false,
+     "description": "file-upload/upload-action-gap in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "file-upload/file-holder-padding-inline",
+     "type": "FLOAT",
+     "key": "7938951cd6955614b3e25260194d213b8ae8fa8b",
+     "hidden": false,
+     "description": "file-upload/file-holder-padding-inline in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "file-upload/file-holder-padding-block",
+     "type": "FLOAT",
+     "key": "bd5977ef4513ff710cda01c3eae6b06b1bd3b217",
+     "hidden": false,
+     "description": "file-upload/file-holder-padding-block in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "file-upload/file-holder-gap",
+     "type": "FLOAT",
+     "key": "1519bc7448ad392b6ab27c9c8ba02e80bbbb8b89",
+     "hidden": false,
+     "description": "file-upload/file-holder-gap in pixels; preserves the authored upload field, status, action, or progress-wrapper spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "search/contextual-padding-sm",
+     "type": "FLOAT",
+     "key": "40bb2b3bf8aa472058c8818148d0cb73edda7dc4",
+     "hidden": false,
+     "description": "search/contextual-padding-start in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "search/contextual-padding-md",
+     "type": "FLOAT",
+     "key": "f0fa8f021901492b0b957d0511e1d7bf0301d510",
+     "hidden": false,
+     "description": "search/contextual-padding-end in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/062"
+      }
+     }
+    },
+    {
+     "name": "search/contextual-padding-block",
+     "type": "FLOAT",
+     "key": "d569d3aecde84f6a6b54ca8378402ed79227213a",
+     "hidden": false,
+     "description": "search/contextual-padding-block in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "search/contextual-gap",
+     "type": "FLOAT",
+     "key": "5f58f51ff00b5d6b4f772cd9fbe862a65ba321e9",
+     "hidden": false,
+     "description": "search/contextual-gap in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "search/contextual-padding-block/filled",
+     "type": "FLOAT",
+     "key": "d1587ddd77d2f9a9bc47a6227562846bd34096af",
+     "hidden": false,
+     "description": "Filled contextual-search block padding in pixels; preserves the authored 8 px variant exception rather than normalizing to 4 px.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "search/contextual-gap/filled",
+     "type": "FLOAT",
+     "key": "1e9ed7451dd830c8f5b9393751933df1913967e7",
+     "hidden": false,
+     "description": "Filled contextual-search content gap in pixels; preserves the authored 6 px variant exception rather than normalizing to 4 px.",
+     "values": {
+      "default": {
+       "alias": "spacing/037"
+      }
+     }
+    },
+    {
+     "name": "search/global-padding-inline",
+     "type": "FLOAT",
+     "key": "e38f31b8b4eb5c70ef0ef97fdbcfb61c25788a64",
+     "hidden": false,
+     "description": "search/global-padding-inline in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "search/global-padding-block",
+     "type": "FLOAT",
+     "key": "af0bf00d0ebd7c631f9f600596b47faeedb7f2a0",
+     "hidden": false,
+     "description": "search/global-padding-block in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/062"
+      }
+     }
+    },
+    {
+     "name": "search/global-gap",
+     "type": "FLOAT",
+     "key": "1bf1d894cf709f5c1d0b705c4ecd8115d1fc728e",
+     "hidden": false,
+     "description": "search/global-gap in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "search/autosuggest-padding-block",
+     "type": "FLOAT",
+     "key": "64eb14375d896415a2494e67675453e208c9a2a9",
+     "hidden": false,
+     "description": "search/autosuggest-padding-block in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "search/autosuggest-content-gap",
+     "type": "FLOAT",
+     "key": "00cdd6926ba0560e4f148706afe421d872fdf52d",
+     "hidden": false,
+     "description": "search/autosuggest-content-gap in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/062"
+      }
+     }
+    },
+    {
+     "name": "search/faceted-padding-inline",
+     "type": "FLOAT",
+     "key": "7468e5a3af7872665f0a05ca385e80412e4c6a58",
+     "hidden": false,
+     "description": "search/faceted-padding-inline in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "search/faceted-padding-block",
+     "type": "FLOAT",
+     "key": "dbbe14cbf0a593acad51deb077f20955cc66be44",
+     "hidden": false,
+     "description": "search/faceted-padding-block in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/062"
+      }
+     }
+    },
+    {
+     "name": "search/faceted-gap",
+     "type": "FLOAT",
+     "key": "487f1e0b14fa3a17e0beb644fe57001f9d255c40",
+     "hidden": false,
+     "description": "search/faceted-gap in pixels; preserves the authored search-control spacing contract.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "assistant-input/control-padding-start",
+     "type": "FLOAT",
+     "key": "8de50357344cdce8e767f665491cbf3af55ebc3d",
+     "hidden": false,
+     "description": "assistant-input/control-padding-start in pixels; preserves the authored Assistant Input spacing contract without affecting cards or conversation content.",
+     "values": {
+      "default": {
+       "alias": "spacing/125"
+      }
+     }
+    },
+    {
+     "name": "assistant-input/control-padding-end",
+     "type": "FLOAT",
+     "key": "759037a3d7bdb7ccaec896d00e18b6876daab379",
+     "hidden": false,
+     "description": "assistant-input/control-padding-end in pixels; preserves the authored Assistant Input spacing contract without affecting cards or conversation content.",
+     "values": {
+      "default": {
+       "alias": "spacing/062"
+      }
+     }
+    },
+    {
+     "name": "assistant-input/placeholder-padding-block",
+     "type": "FLOAT",
+     "key": "3e73261afad37651583676d6843e714554a4d082",
+     "hidden": false,
+     "description": "Assistant Input placeholder block padding in pixels; preserves the authored 5 px inset as a component literal, without creating a generic primitive.",
+     "values": {
+      "default": 5
+     }
+    },
+    {
+     "name": "assistant-input/placeholder-gap",
+     "type": "FLOAT",
+     "key": "12c1bb659727edaa4da8746e5b1ecd5d3f838933",
+     "hidden": false,
+     "description": "assistant-input/placeholder-gap in pixels; preserves the authored Assistant Input spacing contract without affecting cards or conversation content.",
+     "values": {
+      "default": {
+       "alias": "spacing/012"
+      }
+     }
+    },
+    {
+     "name": "assistant-input/action-wrapper-gap",
+     "type": "FLOAT",
+     "key": "824fd22a3d9ba813f0b163f86c2ade64dd82a01b",
+     "hidden": false,
+     "description": "assistant-input/action-wrapper-gap in pixels; preserves the authored Assistant Input spacing contract without affecting cards or conversation content.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "field/padding-inline-sm",
+     "type": "FLOAT",
+     "key": "00d3ca4d790566c7e5673fbdec2f5ba87a32bcf8",
+     "hidden": false,
+     "description": "Inline padding on owned field input/control rows where each side is already 12. Excludes read-only zero padding and preserves asymmetric opposite sides.",
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "link/padding",
+     "type": "FLOAT",
+     "key": "3511d24de7f2a6583df01ef07da95144f6cbc68a",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "spacing/none"
+      }
+     }
+    },
+    {
+     "name": "link/gap",
+     "type": "FLOAT",
+     "key": "609f44e1e28c394b742a688857b9bafd6fa80fb6",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "button/icon-padding/xs",
+     "type": "FLOAT",
+     "key": "237fa03d985e8fd98187207d465a323d32c58d1f",
+     "hidden": false,
+     "description": "Equal padding on all four sides of Small icon-only Button variants. Preserves icon geometry, zero content gap, and HUG sizing.",
+     "values": {
+      "default": {
+       "alias": "spacing/025"
+      }
+     }
+    },
+    {
+     "name": "card/padding-lg",
+     "type": "FLOAT",
+     "key": "1a6e4f62ad8b730807f9108908107a9100d4946e",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "card/padding-md",
+     "type": "FLOAT",
+     "key": "2c2626abdf9b351f0a6fcc1fd1825062fd2590b7",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "card/padding-sm",
+     "type": "FLOAT",
+     "key": "20a9eda7f1e2603632a6f06f6561b719198678aa",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "spacing/075"
+      }
+     }
+    },
+    {
+     "name": "card/gap-lg",
+     "type": "FLOAT",
+     "key": "e9389593379e08eaa5abd378e6f3493579ba8f06",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "spacing/150"
+      }
+     }
+    },
+    {
+     "name": "card/gap-md",
+     "type": "FLOAT",
+     "key": "f7f7b3941f695cefafe2811bb4ff6125d74047fe",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "spacing/100"
+      }
+     }
+    },
+    {
+     "name": "card/gap-sm",
+     "type": "FLOAT",
+     "key": "fa7a169a91341e8e9533cae3dd09df66d5f8c08c",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "spacing/050"
+      }
+     }
+    },
+    {
+     "name": "border-radius/card/lg",
+     "type": "FLOAT",
+     "key": "8bb243cd45c7ecb0796301c21f9dee1d0eff4dfe",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "border-radius/xl"
+      }
+     }
+    },
+    {
+     "name": "icon/foreground",
+     "type": "COLOR",
+     "key": "e9b50d64197de1d90613ca6f912f611fc041939a",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "avatar/ring",
+     "type": "COLOR",
+     "key": "ebf624a14715f2e35bfa27b5bf3b732965ea0600",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "color/white"
+      }
+     }
+    },
+    {
+     "name": "avatar/text",
+     "type": "COLOR",
+     "key": "96139a6d84344a79b274ce9f2246db43691413e2",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "avatar/outline",
+     "type": "COLOR",
+     "key": "2edf3ee8a0456f643cffb3e5e4ab9af7fc824a5f",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "color/neutral/800"
+      }
+     }
+    },
+    {
+     "name": "card/icon-lg",
+     "type": "FLOAT",
+     "key": "0a7503282c4fca48441a7c0618419bca41c229ec",
+     "hidden": false,
+     "values": {
+      "default": {
+       "alias": "sizing/300"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "textStyles": [
+  {
+   "name": "Desktop/Eyebrow",
+   "key": "b0bd3558327f359118ff3df2b1df3c4f850d816e",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 14,
+   "lineHeight": "140%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Heading/Sans/XL",
+   "key": "68e852a39134118f6ca290237d1dbf6bf957877b",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 36,
+   "lineHeight": "120%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ],
+   "description": "36/"
+  },
+  {
+   "name": "Desktop/Heading/Sans/L",
+   "key": "d9184e9692e647f1a60a0059326869ce9414c263",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 32,
+   "lineHeight": "120%",
+   "bound": [
+    "fontFamily",
+    "fontSize"
+   ],
+   "description": "32/124%"
+  },
+  {
+   "name": "Desktop/Heading/Sans/M",
+   "key": "5de0dc334c83f562cbee4bf38566035c0aa1ef05",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 29,
+   "lineHeight": "120%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ],
+   "description": "29/124"
+  },
+  {
+   "name": "Desktop/Heading/Sans/S",
+   "key": "7ae78e13d952be8713fd50fb923c746135395ea2",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 26,
+   "lineHeight": "120%",
+   "bound": [
+    "fontFamily",
+    "fontSize"
+   ],
+   "description": "26/122"
+  },
+  {
+   "name": "Desktop/Heading/Sans/XS",
+   "key": "8c09cd8e64445e18f044be9958e1075e6635eb5a",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 23,
+   "lineHeight": "120%",
+   "bound": [
+    "fontFamily",
+    "fontSize"
+   ],
+   "description": "23/120"
+  },
+  {
+   "name": "Desktop/Heading/Sans/XXS",
+   "key": "dc46b3619952e12b9dccb7c78e2fa9e122a303ae",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 20,
+   "lineHeight": "120%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ],
+   "description": "20/120"
+  },
+  {
+   "name": "Desktop/Heading/Serif/XL",
+   "key": "10f93e3bb480f4abd60aed2152905f6ab53238bb",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 36,
+   "lineHeight": "120%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Heading/Serif/L",
+   "key": "6c112bb953f5ca2958255fe19ee4a51578eb31cd",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 32,
+   "lineHeight": "120%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Heading/Serif/M",
+   "key": "99d8d0386c72757ec9e4aadfb1a3caa3899f9f8f",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 29,
+   "lineHeight": "120%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Heading/Serif/S",
+   "key": "a6c31cb8800dd1440b15de3cc0d4246a4a8941c8",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 26,
+   "lineHeight": "120%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Body/XL/Regular",
+   "key": "a8afc15bdb873719b1db436148f3bd67c623b7b6",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 18,
+   "lineHeight": "140%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ],
+   "description": "18/140"
+  },
+  {
+   "name": "Desktop/Body/XL/Medium",
+   "key": "cc9884f75ae2e7a87ed77d60e21eb1373370f7b5",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 18,
+   "lineHeight": "140%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ],
+   "description": "18/135"
+  },
+  {
+   "name": "Desktop/Body/XL/Bold",
+   "key": "89e0710fe92cabddf73e7531988ed996aaecb356",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 18,
+   "lineHeight": "140%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Body/L/Regular",
+   "key": "b099a5dfa20cffa5dd485323b4b721f83d67ca7f",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 16,
+   "lineHeight": "140%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Body/L/Medium",
+   "key": "94738485f9dc98a4037d88af3298d72990d520aa",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 16,
+   "lineHeight": "140%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Body/L/Bold",
+   "key": "f211e267f6358b44bfdbe41b56bd560aed551715",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 16,
+   "lineHeight": "140%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Body/M/Regular",
+   "key": "604e905218c5a662b17a9bd32386950b1b50da00",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 14,
+   "lineHeight": "140%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Body/M/Medium",
+   "key": "e67c45c3bd6e3f41c5a3cc96501565f4429018b5",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 14,
+   "lineHeight": "140%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Body/M/Bold",
+   "key": "b4a30529f02225ec559132d29f09aa2f5e760b5b",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 14,
+   "lineHeight": "140%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Body/S/Regular",
+   "key": "c93b3ed3384f0b855fd21d37772e659788e2a321",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 12,
+   "lineHeight": "120%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Body/S/Medium",
+   "key": "6c39dfc3b750a8f76667bbdab0310a7ce0697776",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 12,
+   "lineHeight": "120%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Body/S/Bold",
+   "key": "0021ffac29f16774e9b80745dacca9d3575cc104",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 12,
+   "lineHeight": "120%",
+   "bound": [
+    "fontSize",
+    "fontStyle",
+    "fontFamily"
+   ]
+  },
+  {
+   "name": "Desktop/Display/Serif/Reg/XXL",
+   "key": "bc6dd1ed8f94d0087418e79efbb00469a6436232",
+   "family": "Enterprise Serif Text VF",
+   "style": "Regular",
+   "size": 94,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Reg/XL",
+   "key": "b4ec08b93a971f84c065b0ec81a8090314623cbc",
+   "family": "Enterprise Serif Text VF",
+   "style": "Regular",
+   "size": 82,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Reg/L",
+   "key": "f56870b6f7063f246e986c659c8ac028dadd66c4",
+   "family": "Enterprise Serif Text VF",
+   "style": "Regular",
+   "size": 69,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Reg/M",
+   "key": "51cf9c8729bebf77b158a74652c72e7db4c11a76",
+   "family": "Enterprise Serif Text VF",
+   "style": "Regular",
+   "size": 57,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Reg/S",
+   "key": "bbe6bb2cf3f44f9c0bcc232937f4f75eca5573ba",
+   "family": "Enterprise Serif Text VF",
+   "style": "Regular",
+   "size": 48,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Reg/XS",
+   "key": "5cdf6665357c1bcc928be1e08de452d936bd9242",
+   "family": "Enterprise Serif Text VF",
+   "style": "Regular",
+   "size": 41,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Med/XXL",
+   "key": "af4be592ab75acbbf8e3a23c1adf61b2ac5ebba4",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium",
+   "size": 94,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Med/XL",
+   "key": "3c5160c781028c781319dc7cc5a97fe7218b37cb",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium",
+   "size": 82,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Med/L",
+   "key": "3a0b3c9ce4b39459799bcc5f1c89f4679606b59d",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium",
+   "size": 69,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Med/M",
+   "key": "155931ff0503512948a250968919c92e94ac7760",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium",
+   "size": 57,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Med/S",
+   "key": "f7a48e0d5f1ca9e233a93cbcdd72a38ee378e29e",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium",
+   "size": 48,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Med/XS",
+   "key": "e7d9dfd7c7cd0bbfdf7e22a169f760095685a510",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium",
+   "size": 41,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Semibold/XXL",
+   "key": "b05375272af581c6bd4bb52b96f3cd7cf38f5ef1",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 94,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Semibold/XL",
+   "key": "47f81bd56f2bb25c979d5be9fec5b76b9d10a879",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 82,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Semibold/L",
+   "key": "a8bef2d67947a2ca15eace11fd0a05b61221c3b4",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 69,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Semibold/M",
+   "key": "b6cf78a2b323e6c42bb1866804ad63f8f48ac42f",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 57,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Semibold/S",
+   "key": "8d44806373534fe3d946436e37ed2b2774712ac4",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 48,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Serif/Semibold/XS",
+   "key": "6ed1d4590d7c4287d5b268b789eec3d5e38732cb",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 41,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Reg/XXL",
+   "key": "6fa2fcd61e97bedfe54504b58845cfc8a1ad989f",
+   "family": "Enterprise Serif Text VF",
+   "style": "Italic",
+   "size": 94,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Reg/XL",
+   "key": "48408b685ef68f009365f44f1854eed8aef1252b",
+   "family": "Enterprise Serif Text VF",
+   "style": "Italic",
+   "size": 82,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Reg/L",
+   "key": "5a9dcb89398bb749aafcbf8647854e8cd493b3f5",
+   "family": "Enterprise Serif Text VF",
+   "style": "Italic",
+   "size": 69,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Reg/M",
+   "key": "aaf6a1e2e57995cc4aebd0054bee72ae0982468c",
+   "family": "Enterprise Serif Text VF",
+   "style": "Italic",
+   "size": 57,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Reg/S",
+   "key": "80cee315eeaac911e970411553e4cdf8f86b0a1b",
+   "family": "Enterprise Serif Text VF",
+   "style": "Italic",
+   "size": 48,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Reg/XS",
+   "key": "8e507a5a2250181c86357c213296373ba0d813eb",
+   "family": "Enterprise Serif Text VF",
+   "style": "Italic",
+   "size": 41,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Med/XXL",
+   "key": "1353942a5f6c7edc325ce8d8e78171cf76110ecf",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium Italic",
+   "size": 94,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Med/XL",
+   "key": "efa7a98a14fa515715bf862664ff0cd7c09320d2",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium Italic",
+   "size": 82,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Med/L",
+   "key": "eeab709af32e8602b765ef02b9f382e5f0ac9b36",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium Italic",
+   "size": 69,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Med/M",
+   "key": "9841413df04b1e2334764784c45315795c76f61c",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium Italic",
+   "size": 57,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Med/S",
+   "key": "6ac4d9e00f47c172ab17d5981bf24d70c06de26f",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium Italic",
+   "size": 48,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Med/XS",
+   "key": "d1ad073c4156535238b76103270df0b2e09d91bd",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium Italic",
+   "size": 41,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Semi/XXL",
+   "key": "483329b386b607535216fcbf8252d5f1bea33ce1",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold Italic",
+   "size": 94,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Semi/XL",
+   "key": "6a0f530f216437563fc622a0f10abd703eb29e0b",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold Italic",
+   "size": 82,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Semi/L",
+   "key": "f2447e0c95c7d3d1ea7f6557ad8d2d2135db996a",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold Italic",
+   "size": 69,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Semi/M",
+   "key": "4febf0e6a6303a6082a3409e77b8484a4edb0346",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold Italic",
+   "size": 57,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Semi/S",
+   "key": "1d69861d6ca70c00105273e7dc940cd72810275b",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold Italic",
+   "size": 48,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Italic/Semi/XS",
+   "key": "daa084aa4454971fb0633dcab1ae61ef82c58d6f",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold Italic",
+   "size": 41,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Reg/XXL",
+   "key": "fd3865a3426d85b98660bebc215b8667ff69a74c",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 94,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Reg/XL",
+   "key": "a2f111e8417f88652a2e9cd6f891e1d0a08a6c72",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 82,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Reg/L",
+   "key": "23058ed1e67c6dcf5536c97230879baabe15eee9",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 69,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Reg/M",
+   "key": "21ae289b9e27e7010543504b4ed7f75aa1453e75",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 57,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Reg/S",
+   "key": "7e9b47fce56a645652617577b3e1ea2495fe8423",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 48,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Reg/XS",
+   "key": "8a1469f5ff08caddfa0bd4ac8dae4141a1b787ad",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 41,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Med/XXL",
+   "key": "d9c069f1411dfec978682dc13a823fa718343b24",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 94,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Med/XL",
+   "key": "0e57f75343b90939d36942d81d9d43f64cba5595",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 82,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Med/L",
+   "key": "e9129bc5f5d05add3799836a3e304c0b23575196",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 69,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Med/M",
+   "key": "3c54a5bbccc286e30b610e36d3a554b4fe51b161",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 57,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Med/S",
+   "key": "c5be80c4e675a72dda5aa14cf30f7e8b0ed2ff6d",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 48,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Med/XS",
+   "key": "deb283e7293c977fd597144eeccbf54e04cfe9a1",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 41,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Bold/XXL",
+   "key": "bf92fd4ee89146820d55dae485e61174ecf8aee3",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 94,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Bold/XL",
+   "key": "dc3df2a356a236cdaa1ca591f53fe555129e0ccd",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 82,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Bold/L",
+   "key": "1b5bf35a9861e693cc87a600cc016a7502327f18",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 69,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Bold/M",
+   "key": "eeb25b4acd56c8c813ca10b744f4416b6808fa13",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 57,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Bold/S",
+   "key": "aa8b97cd76449969abef6f3f406b5b8da3c6692a",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 48,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Desktop/Display/Sans/Bold/XS",
+   "key": "a114e3e951941b93dae565b61bb24c86b85bd319",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 41,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Heading/Sans/XL",
+   "key": "2b4b994b02327d6ed80c51a2f4fa9e3f29f05650",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 32,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Heading/Sans/L",
+   "key": "1f6c219c5dde6771ec4cf7a160c8cc52faae6e79",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 29,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Heading/Sans/M",
+   "key": "4bee82f6995f2476c69513a6f9de4be6e587e532",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 26,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Heading/Sans/S",
+   "key": "c6ab9916d70ad7391e8881135d7a104b88514781",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 23,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Heading/Sans/XS",
+   "key": "5821a6c51b6c6b1dd90bba74737d29862941bcb7",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 20,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Heading/Sans/XXS",
+   "key": "38ca5ceac0aa6fb0777b32e313b85e0e53c4872d",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 18,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Heading/Serif/XL",
+   "key": "7288353f686369251d03431faf0c36724eb5bf4a",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 32,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Heading/Serif/L",
+   "key": "ce9d06beb6d309b78a2aa81150a0274666d16b8e",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 29,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Heading/Serif/M",
+   "key": "5b3cceb3234801e90d49b5894726037727a6e5e5",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 26,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Heading/Serif/S",
+   "key": "53f91af1d4d8d8587edd03d2aa3db229a01ecc82",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 23,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/XL/Regular",
+   "key": "9f405bc721312c71cf188eeea6243a03d4e83fe8",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 16,
+   "lineHeight": "140%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/XL/Medium",
+   "key": "405a2be5580ed059665094b8a7b932b8d67e3def",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 16,
+   "lineHeight": "140%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/XL/Bold",
+   "key": "9fd6a8084fda89a122cb34196d32630839771831",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 16,
+   "lineHeight": "140%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/L/Regular",
+   "key": "0d19fb8a7f1868db9c5e5805e508c289b34996a9",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 14,
+   "lineHeight": "140%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/L/Medium",
+   "key": "d52839be64e52ff5b962fd5ea9f7525fd20bee19",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 14,
+   "lineHeight": "140%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/L/Bold",
+   "key": "bf0e8ec1b068570b58ecf86b299fcae39d84cd95",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 14,
+   "lineHeight": "140%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/M/Regular",
+   "key": "468c96d8a9b104a201d1ab2a026761133464f827",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 12,
+   "lineHeight": "140%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/M/Medium",
+   "key": "4ef3b946559af4462f5a004c3bd9fa2b9243faca",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 12,
+   "lineHeight": "140%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/M/Bold",
+   "key": "91f8b3dd02472a41775643f7952727d3802d6a56",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 12,
+   "lineHeight": "140%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/S/Regular",
+   "key": "c6599f861e1249017fd8f5947732b8bfae591931",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 11,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/S/Medium",
+   "key": "b27c4bfe73034f7d5687f7badeb0fa18632fe730",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 11,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Body/S/Bold",
+   "key": "63fc1fac9038e82dab22a15b6cad9bbc8f2d71d0",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 11,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Display/Serif/Semi",
+   "key": "195e6b1f2259cf6c6971a58fe28b0fa0d22ee89c",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold",
+   "size": 36,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Display/Serif/Med",
+   "key": "228853452764383dcf1394484e9e4d41a190f604",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium",
+   "size": 36,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Display/Serif/Reg",
+   "key": "0a24bda7829caf1affbe75caa41914ec18af58b6",
+   "family": "Enterprise Serif Text VF",
+   "style": "Regular",
+   "size": 36,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Display/Italic/Semi",
+   "key": "f25c597cab078d76780f1b525fcbea2198c63864",
+   "family": "Enterprise Serif Text VF",
+   "style": "Semibold Italic",
+   "size": 36,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Display/Italic/Med",
+   "key": "0315425530f2dfe5a16f82bc5fae1b2cb6849649",
+   "family": "Enterprise Serif Text VF",
+   "style": "Medium Italic",
+   "size": 36,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Display/Italic/Reg",
+   "key": "2be132ed4f0e174c924724201f8c4a769c8b7204",
+   "family": "Enterprise Serif Text VF",
+   "style": "Italic",
+   "size": 36,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Display/Sans/Bold",
+   "key": "8cca6ed5a6d2a1835f04aef3a4df0d0844938cfd",
+   "family": "Enterprise Sans VF",
+   "style": "Bold",
+   "size": 36,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Display/Sans/Med",
+   "key": "ca1a1079b52d09e9c05b60a7bc3f629a7864a619",
+   "family": "Enterprise Sans VF",
+   "style": "Medium",
+   "size": 36,
+   "lineHeight": "120%",
+   "bound": []
+  },
+  {
+   "name": "Mobile/Display/Sans/Reg",
+   "key": "d7de143983d8eac67f77ce01690675ffb1eefb55",
+   "family": "Enterprise Sans VF",
+   "style": "Regular",
+   "size": 36,
+   "lineHeight": "120%",
+   "bound": []
+  }
+ ],
+ "effectStyles": [
+  {
+   "name": "Standard Focus",
+   "key": "86eb2dd630c06da65eb83e3758d49b1a653316b1",
+   "effects": [
+    "DROP_SHADOW",
+    "DROP_SHADOW",
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "Menu Focus",
+   "key": "a281e5f855e25b5def78b9efd8c33c29463bcb1d",
+   "effects": [
+    "INNER_SHADOW",
+    "INNER_SHADOW",
+    "INNER_SHADOW"
+   ]
+  },
+  {
+   "name": "shadow/xxs",
+   "key": "6ef6ef9d271f11d7329e60c04623cf01620737bb",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "shadow/xs",
+   "key": "6f9221b255a508df830aa6c136a72f6564a14679",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "shadow/sm",
+   "key": "8aec274573fba3a22a6366a94521f14cce083b2a",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "shadow/md",
+   "key": "5877c91c3deaab4b000065e036db3b20171d585e",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "shadow/lg",
+   "key": "5c8e853f701bab9e6aba29f71d26067d5896b37a",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "shadow/xl",
+   "key": "3e282efe2c195ef7d2ffc4333970a59dfc95d89c",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "shadow/xxl",
+   "key": "d2b2ce954efc81b529d03fec542204507475edcf",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "shadow/hairline",
+   "key": "28c2159b33d618425188246a4b828b32e8d3ead5",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "shadow/top-xxs",
+   "key": "b6e6fdfc09713f01a918db699c8e7a3df53cb54b",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "shadow/inner-xs",
+   "key": "ce4218adaf379a0fe83646423b1d5210ec04cd88",
+   "effects": [
+    "INNER_SHADOW"
+   ]
+  },
+  {
+   "name": "avatar/ring",
+   "key": "38c8f7cb8ceee0062220000431b4d440eaf11bb3",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "avatar/ring-sm",
+   "key": "ec31cb765cbe205850be0dc25d2baf587936e2c9",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "avatar/ring-double",
+   "key": "5ea7e89a3fc264b228b1261e09a72642850e564f",
+   "effects": [
+    "INNER_SHADOW",
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "ring/neutral-subtle",
+   "key": "b3ae0f6900fd0c880c8318bc6c02b4c692e1eba2",
+   "effects": [
+    "DROP_SHADOW",
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "ring/success",
+   "key": "eac1078de0d6afe63b47f063c85d310cc552415b",
+   "effects": [
+    "DROP_SHADOW",
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "ring/strong",
+   "key": "25e79b1e21f36b85eaa1401e78f40683a749e900",
+   "effects": [
+    "DROP_SHADOW",
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "ring/strong-lg",
+   "key": "3a4729d494f9db4c660b95683f345bddcb0ea47f",
+   "effects": [
+    "DROP_SHADOW",
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "blur/sm",
+   "key": "dde12caecfaae0836f9c0722f8b87a2f8df01bb9",
+   "effects": [
+    "LAYER_BLUR"
+   ]
+  },
+  {
+   "name": "_doc/glow-pink",
+   "key": "666106033afde45c36ee42f9b56d2e0e07fc4ec8",
+   "effects": [
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "_doc/sticky",
+   "key": "afcfb2bffd2df5a6f705b8bef19a05e4ecf3d02a",
+   "effects": [
+    "DROP_SHADOW",
+    "DROP_SHADOW",
+    "DROP_SHADOW"
+   ]
+  },
+  {
+   "name": "_doc/code-inset",
+   "key": "2febe3b02369de9a062c9b2fc3e185189ed7af2a",
+   "effects": [
+    "INNER_SHADOW",
+    "INNER_SHADOW"
+   ]
+  }
+ ],
+ "paintStyles": [
+  {
+   "name": "Black",
+   "key": "bad6ad827f072c495156adb143b1ef438a671f40",
+   "type": "SOLID"
+  },
+  {
+   "name": "White",
+   "key": "0a422847c885a20f5b3761a479e25d6895648d19",
+   "type": "SOLID"
+  },
+  {
+   "name": "Brand Primary/50 - Optum orange",
+   "key": "e0b5de82deb8bb4ee3b254b35ef6f072cd363bff",
+   "type": "SOLID"
+  },
+  {
+   "name": "Brand Primary/100 - Warm gray",
+   "key": "a9f46598a737f41bf10321f1ddf676a3fc42cd38",
+   "type": "SOLID"
+  },
+  {
+   "name": "Brand Primary/5 - warm white",
+   "key": "2bbd4012e82a5afa426c5f816af58b34d1facc54",
+   "type": "SOLID"
+  },
+  {
+   "name": "Brand Accent/Dawn",
+   "key": "ecfa09a13c3a1992aba420ff67f0bd9fcdab98ef",
+   "type": "SOLID"
+  },
+  {
+   "name": "Brand Accent/sunset",
+   "key": "d5cc84877abdc80372692fa3f231967e9dd1662a",
+   "type": "SOLID"
+  },
+  {
+   "name": "Brand Accent/Sky blue",
+   "key": "1b821d4be95cb4a4c6b8f327d0b2a6eb0d2d6f51",
+   "type": "SOLID"
+  },
+  {
+   "name": "Brand Accent/Horizon",
+   "key": "2ff12ffd9505d649e2b26a719934c32ca98362a2",
+   "type": "SOLID"
+  },
+  {
+   "name": "Interaction accent/Muslin",
+   "key": "6b4e19273956e6cb3e52a5b8b502a91fc0a45626",
+   "type": "SOLID"
+  },
+  {
+   "name": "Link interaction/Hyperlink",
+   "key": "f34bfbcc1fe2c5044e5de673673b19a5512726be",
+   "type": "SOLID"
+  },
+  {
+   "name": "Link interaction/Link hover",
+   "key": "f775a3b8bc61b12126a3d41ceb7273290727b455",
+   "type": "SOLID"
+  },
+  {
+   "name": "Vibrant Interaction/5 - Porcelain",
+   "key": "97e4ee7d9161e44f024e5169dc5ea0fb359daf82",
+   "type": "SOLID"
+  },
+  {
+   "name": "Vibrant Interaction/20 - Peach",
+   "key": "ea3461162dfa7b22a522e8f570ef4db9d615113d",
+   "type": "SOLID"
+  },
+  {
+   "name": "Vibrant Interaction/70 - Dark orange",
+   "key": "0a97095bc34c725b237f9cf8c8344d786fc6eefa",
+   "type": "SOLID"
+  },
+  {
+   "name": "Vibrant Interaction/75 - Persimmon",
+   "key": "407be87332806fc3f22886b5182adb37372cdcd9",
+   "type": "SOLID"
+  },
+  {
+   "name": "Vibrant Interaction/80 - Brick",
+   "key": "f2197b96e775c60efb33ec3720bf640f16d3103b",
+   "type": "SOLID"
+  },
+  {
+   "name": "Destruction Interaction/20",
+   "key": "3c8dc003682e1996184a1c124edd356172711130",
+   "type": "SOLID"
+  },
+  {
+   "name": "Destruction Interaction/50",
+   "key": "3b479c948e060305419c3552981b46f9ab20db7a",
+   "type": "SOLID"
+  },
+  {
+   "name": "Destruction Interaction/70",
+   "key": "1e389900aca757b02485578f96b053c01505d322",
+   "type": "SOLID"
+  },
+  {
+   "name": "Neutral/50",
+   "key": "45a8996aa73dbe6d642574d6607fe503685edf07",
+   "type": "SOLID"
+  },
+  {
+   "name": "Neutral/100",
+   "key": "9b7f2d1e26875b8c5bd0240fdc018f97684e87b4",
+   "type": "SOLID"
+  },
+  {
+   "name": "Neutral/200",
+   "key": "e0c8148a1ebe5d770d169f483fd4a723c81b4a82",
+   "type": "SOLID"
+  },
+  {
+   "name": "Neutral/300",
+   "key": "efca55e8dff00ca4f8ab00da6f048431f1fd7a24",
+   "type": "SOLID"
+  },
+  {
+   "name": "Neutral/400",
+   "key": "c7262f3b775b9893d4f6de13c510d00eefc79177",
+   "type": "SOLID"
+  },
+  {
+   "name": "Neutral/500",
+   "key": "6feb60037698a20f11522794d2ccc20ffdb756e0",
+   "type": "SOLID"
+  },
+  {
+   "name": "Neutral/600",
+   "key": "896a9ca4b198ba0f2bee3eb579d2ceace332b3e1",
+   "type": "SOLID"
+  },
+  {
+   "name": "Neutral/700",
+   "key": "82cdc032175e7484b173c5de9ea04701ba7904d3",
+   "type": "SOLID"
+  },
+  {
+   "name": "Neutral/800",
+   "key": "328bb57b225d4d55f49a4078ee0677cf544096b4",
+   "type": "SOLID"
+  },
+  {
+   "name": "Neutral/900",
+   "key": "1b45409b7136576b89418ec7f9f33b2b298ea2c1",
+   "type": "SOLID"
+  },
+  {
+   "name": "Semantic/Success/70",
+   "key": "04542d212feb6f2eec7805c77989392e663662bb",
+   "type": "SOLID"
+  },
+  {
+   "name": "Semantic/Success/05",
+   "key": "b5ebeeabf15dfb9f2d9435377c0cd3454ad32657",
+   "type": "SOLID"
+  },
+  {
+   "name": "Semantic/Danger/05",
+   "key": "f100e7131fd9fca4205aefd213c32798b5bbf762",
+   "type": "SOLID"
+  },
+  {
+   "name": "Semantic/Danger/70",
+   "key": "27879248ab393301587764f1cae981d6e0504afc",
+   "type": "SOLID"
+  },
+  {
+   "name": "Semantic/Warning/05",
+   "key": "15f3392e7bbee92c0394cd6ddbd92d76c850fd6b",
+   "type": "SOLID"
+  },
+  {
+   "name": "Semantic/Warning/90",
+   "key": "7a096643e14deaac3d11790fff5728eeceac0224",
+   "type": "SOLID"
+  },
+  {
+   "name": "Semantic/Information/05",
+   "key": "c0d1049709160665aae655c0860c04dc2b1a0514",
+   "type": "SOLID"
+  },
+  {
+   "name": "Semantic/Information/70",
+   "key": "6a8fef87a85b6ccf3ec28483e3a977b39b0b9a37",
+   "type": "SOLID"
+  },
+  {
+   "name": "DataViz/Turquoise",
+   "key": "fa78e518f43a0a724ec61f2cdf419a7d46142d38",
+   "type": "SOLID"
+  },
+  {
+   "name": "DataViz/Pink",
+   "key": "d93c09aa3d750adc89ea6446fe0457806b07d976",
+   "type": "SOLID"
+  },
+  {
+   "name": "DataViz/Purple",
+   "key": "c36da97484a973c0614125e285db72aaee551c77",
+   "type": "SOLID"
+  },
+  {
+   "name": "DataViz/Tangerine",
+   "key": "a999c82dd83a5fd1b63790ada5d803106c42548d",
+   "type": "SOLID"
+  },
+  {
+   "name": "DataViz/Sapphire",
+   "key": "b23fff6ccecc082820a7290dae3bcbb85aaab298",
+   "type": "SOLID"
+  },
+  {
+   "name": "DataViz/Alert/Red",
+   "key": "3fbc64de0181c411d4984fc1d2363a19fca7dea1",
+   "type": "SOLID"
+  },
+  {
+   "name": "DataViz/Alert/Yellow 20",
+   "key": "2b7002183c914fbf56009e83acc923b88d7f6213",
+   "type": "SOLID"
+  },
+  {
+   "name": "DataViz/Alert/Yellow stroke",
+   "key": "d8e86b3e3a86c8a2eb4bacde7c81dadd0ee19e41",
+   "type": "SOLID"
+  },
+  {
+   "name": "DataViz/Alert/Green 40",
+   "key": "a4957e5169dad2a15ebc11fb1670cb50f910fa6f",
+   "type": "SOLID"
+  },
+  {
+   "name": "DataViz/Alert/Green stroke",
+   "key": "112489f75290d436c29827c2044cd5602593f486",
+   "type": "SOLID"
+  }
+ ],
+ "gridStyles": [
+  {
+   "name": "desktop widescreen",
+   "key": "d31e76126f50ece0fab0102fdb3e704dc9f868d8",
+   "grids": [
+    "COLUMNS 12"
+   ]
+  },
+  {
+   "name": "desktop",
+   "key": "4174cf0aaa4b5b21fe185672ae3a6b15b204aef7",
+   "grids": [
+    "COLUMNS 12"
+   ]
+  },
+  {
+   "name": "tablet landscape",
+   "key": "43c889aa4b55c0a201c9566bf750e1bbd99a1d8b",
+   "grids": [
+    "COLUMNS 6"
+   ]
+  },
+  {
+   "name": "tablet portrait",
+   "key": "7738cc4910dcc213cce00a88aa56f4226a041b7a",
+   "grids": [
+    "COLUMNS 4"
+   ]
+  },
+  {
+   "name": "mobile",
+   "key": "79e997e9cda6822d90fb8d0b80604a2da5cb41dd",
+   "grids": [
+    "COLUMNS 4"
+   ]
+  }
+ ],
+ "remoteVariables": 0
+}

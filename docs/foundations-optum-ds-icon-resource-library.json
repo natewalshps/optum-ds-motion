@@ -1,0 +1,130 @@
+{
+ "file": "Optum DS Icon & Resource Library",
+ "fileKey": null,
+ "pages": 8,
+ "collections": [
+  {
+   "name": "Devices",
+   "key": "deb8fa12f724bc776f2e5ffb46dd515c7cfa55b7",
+   "remote": true,
+   "source": "bound in this file, owned by another library",
+   "modes": [
+    "Desktop",
+    "Mobile"
+   ],
+   "defaultMode": "Desktop",
+   "variables": [
+    {
+     "name": "Icons/Payment Chip Large Height",
+     "type": "FLOAT",
+     "key": "bec7b4a5b7196aa08fce537ece7bc7ba6794e37a",
+     "hidden": false,
+     "remote": true,
+     "values": {
+      "Desktop": 24,
+      "Mobile": 20
+     },
+     "aliases": {
+      "Desktop": "Payment Chip/Height-Large",
+      "Mobile": "Payment Chip/Height-Small"
+     }
+    },
+    {
+     "name": "Icons/Payment Chip Large Width",
+     "type": "FLOAT",
+     "key": "28c2db78a054b3e4f5819adda5da746842b81e84",
+     "hidden": false,
+     "remote": true,
+     "values": {
+      "Desktop": 42,
+      "Mobile": 35
+     },
+     "aliases": {
+      "Desktop": "Payment Chip/Width-Large",
+      "Mobile": "Payment Chip/Width-Small"
+     }
+    },
+    {
+     "name": "Icons/Payment Chip Small Height",
+     "type": "FLOAT",
+     "key": "c2014766befc24dfe949d9f4b85886cbbc7cdc4a",
+     "hidden": false,
+     "remote": true,
+     "values": {
+      "Desktop": 20,
+      "Mobile": 20
+     },
+     "aliases": {
+      "Desktop": "Payment Chip/Height-Small",
+      "Mobile": "Payment Chip/Height-Small"
+     }
+    },
+    {
+     "name": "Icons/Payment Chip Small Width",
+     "type": "FLOAT",
+     "key": "74e17e3207de3c16abfb8e9bbd34f1fc822cf2c4",
+     "hidden": false,
+     "remote": true,
+     "values": {
+      "Desktop": 35,
+      "Mobile": 35
+     },
+     "aliases": {
+      "Desktop": "Payment Chip/Width-Small",
+      "Mobile": "Payment Chip/Width-Small"
+     }
+    },
+    {
+     "name": "Padding/Base/Padding-md",
+     "type": "FLOAT",
+     "key": "e67bd44ddb3c4452e1f0c8f5a36e46f897ba3d85",
+     "hidden": false,
+     "remote": true,
+     "values": {
+      "Desktop": 24,
+      "Mobile": 16
+     },
+     "aliases": {
+      "Desktop": "Pixels/24",
+      "Mobile": "Pixels/16"
+     }
+    },
+    {
+     "name": "Radius/radius-md",
+     "type": "FLOAT",
+     "key": "d6cf54151fa8856de0f4c88ca5028b82734377a7",
+     "hidden": false,
+     "remote": true,
+     "values": {
+      "Desktop": 12,
+      "Mobile": 8
+     },
+     "aliases": {
+      "Desktop": "Radius/md",
+      "Mobile": "Radius/sm"
+     }
+    },
+    {
+     "name": "Spacing/spacing-1",
+     "type": "FLOAT",
+     "key": "e04f53bb08b3005a8ae96aaa01d00943c754be76",
+     "hidden": false,
+     "remote": true,
+     "values": {
+      "Desktop": 8,
+      "Mobile": 8
+     },
+     "aliases": {
+      "Desktop": "Pixels/8",
+      "Mobile": "Pixels/8"
+     }
+    }
+   ]
+  }
+ ],
+ "textStyles": [],
+ "effectStyles": [],
+ "paintStyles": [],
+ "gridStyles": [],
+ "remoteVariables": 7
+}
